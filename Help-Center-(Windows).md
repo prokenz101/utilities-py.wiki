@@ -1,4 +1,4 @@
-# Utilities Help Center
+# Utilities Help Center (Windows)
 
 Aha, so you have stumbled upon the utilities help center. If you don't know how to use a certain utility, maybe one of these links should help you out.
 
