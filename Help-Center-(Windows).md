@@ -37,6 +37,7 @@ In the first one, we see that pressing F8 selects the entire thing, making it ba
 | [Youtube Search](#youtube-search) | Searches youtube. |
 | [Google Images Search](#google-images-search) | Searches google images. |
 | [Translate](#translate) | Translates text via google translate. |
+| [Spacer](#spacer) | Spaces out text -> h e l l o. |
 | [Sarcasm](#sarcasm) | Randomly switches case, lIkE ThIs |
 | [Spoilerspam](#spoilerspam) | Turns each induvidual letter into a spoiler. (For Discord) |
 | [Copypaste](#copypaste) | Copies annoying-to-get characters to the clipboard. |
@@ -109,6 +110,13 @@ english, french, spanish, japanese, chinese, arabic
 There are no aliases for this utility.
 
 <br />
+
+## Spacer
+A utility that spaces out your text.
+
+Example: `spacer hello world` returns h e l l o   w o r l d
+
+There are no aliases for this utility.
 
 ## Sarcasm
 Utility which alternates your text from uppercase to lowercase.
