@@ -204,17 +204,19 @@ There are no aliases for this utility.
 ## Spam
 A more interesting utility.
 
-This utility types whatever you ask it to and presses enter a set amount of times at a set interval. The syntax is a bit complex but easy if you understand it.
+This utility types whatever you ask it to and presses enter a set amount of times at a set interval at a set typing speed. The syntax is a bit complex but easy if you understand it.
 
 If you want to stop the spammer, then put your mouse in any corner of the screen while it starts to type, it should give a notification showing that it has stopped spamming.
 
-Syntax: `spam {number} {text} {--interval=int in seconds}
+Syntax: `spam {number} {typing speed} {text} {--interval=int in seconds}
 
-Example: `spam 10 hello world! --interval=3` will type "hello world!" 10 times every 3 seconds.
+Example: `spam 10 0.04 hello world! --interval=3` will type "hello world!" 10 times every 3 seconds hitting a letter every 0.04 seconds.
 
-Note: If you want the spammer to spam infinitely, then use `infinite` as a number, example: `spam infinite hello world --interval=3` which spams "hello world" every 3 seconds forever.
+Note: If you want the spammer to spam infinitely, then use `infinite` as a number, example: `spam infinite 0.04 hello world --interval=3` which spams "hello world" every 3 seconds forever hitting each key every 0.04.
 
 Another Note: If you do not want an interval, then you can leave that blank. Example: `spam infinite hello world` which spams "hello world" at max speed forever. However, this can crash certain apps due to how fast it types, so tread carefully.
+
+Another Another Note: If you don't want an interval in typing speed (make it type extremely fast), then you can use `fast` as the typing speed, example: `spam infinite fast hello world --interval=3` which spams "hello world" every 3 seconds at maximum typing speed forever. Using `fast` can also crash apps due to the high speed typing.
 
 There are no aliases for this utility.
 
