@@ -9,7 +9,7 @@ They are: [pyperclip](https://pypi.org/project/pyperclip/), [pyautogui](https://
 ## Notes:
 Here are just some quick notes for you to read before you start playing around and going ham with utilities.
 
-1. **Avoid** playing around with file paths and renaming folders. A lot of utilities is hard-coded for specific file paths, like renaming the supplementary-ahks folder will stop `arrowmouse` from working at all, and potentially `autoclick` as well.
+1. **Avoid** playing around with file paths and renaming files. Utilities will not work properly if file names are different.
 
 2. Follow correct syntax. If you intentionally try and mess with the syntax of commands like `autoclick amogus` or something, you most likely will be greeted by an error message or in this case, autohotkey being completely bamboozled on why the hell you want to click on the mouse button "amogus". Most commands are able to handle running commands with no arguments like running just `copypaste` with no key, but some commands like autoclick aren't able to do that.
 
