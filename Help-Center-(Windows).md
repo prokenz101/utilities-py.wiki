@@ -42,6 +42,7 @@ In the first one, we see that pressing F8 selects the entire thing, making it ba
 | [Spoilerspam](#spoilerspam) | Turns each induvidual letter into a spoiler. (For Discord) |
 | [Copypaste](#copypaste) | Copies annoying-to-get characters to the clipboard. |
 | [Emojify](#emojify) | Turns each letter into an emoji (For Discord) |
+| [Binary](#binary) | Turns text into binary characters and vice versa. |
 | [Spam](#spam) | Types text repeatedly. |
 | [Autoclick](#autoclick) | An autoclicker. |
 | [TapeMouse](#tapemouse) | Holds down a specific mouse button. |
@@ -196,6 +197,21 @@ Or this image:
 <img src="https://github.com/prokenz101/utilities/blob/main/media/emojifyexample.png"/>
 
 Copypasting that into discord will show all the letters as their own emoji.
+
+There are no aliases for this utility.
+
+<br />
+
+## Binary
+A utility that converts text into binary.
+
+This utility detects if text is binary or not and then changes it accordingly.
+
+Example: `binary 1101000 1100101 1101100 1101100 1101111 00100000 1110111 1101111 1110010 1101100 1100100` returns "hello world".
+
+Example 2: `binary hello world` returns "1101000 1100101 1101100 1101100 1101111 00100000 1110111 1101111 1110010 1101100 1100100".
+
+This utility is not supposed by [Format](#format).
 
 There are no aliases for this utility.
 
