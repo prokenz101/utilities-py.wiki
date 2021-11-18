@@ -360,7 +360,7 @@ There are no aliases for this utility.
 ## Title
 A very simple utility that turns the first letter of text to uppercase.
 
-Example: `titlecase hello how are you doing` returns "Hello How Are You Doing"
+Example: `title hello how are you doing` returns "Hello How Are You Doing"
 
 There are no aliases for this utility.
 
