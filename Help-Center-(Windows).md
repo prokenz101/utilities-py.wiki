@@ -43,6 +43,7 @@ In the first one, we see that pressing F8 selects the entire thing, making it ba
 | [Copypaste](#copypaste) | Copies annoying-to-get characters to the clipboard. |
 | [Emojify](#emojify) | Turns each letter into an emoji (For Discord) |
 | [Binary](#binary) | Turns text into binary characters and vice versa. |
+| [Hexadecimal](#hexadecimal) | Turns text into hexadecimal and vice versa. |
 | [Spam](#spam) | Types text repeatedly. |
 | [Autoclick](#autoclick) | An autoclicker. |
 | [TapeMouse](#tapemouse) | Holds down a specific mouse button. |
@@ -69,9 +70,11 @@ In the first one, we see that pressing F8 selects the entire thing, making it ba
 # How to use all of the utilities:
 
 ## Google Search
-A simple utility which searches google. Prefix is `-`.
+A simple utility which searches google. Prefix is `- `.
 
-Example: `-hello world` opens ["hello world"](https://www.google.com/search?q=hello+world) in google.
+Note: There must be a space in between the `-` and the search query.
+
+Example: `- hello world` opens ["hello world"](https://www.google.com/search?q=hello+world) in google.
 
 There are no aliases for this utility.
 
@@ -203,7 +206,7 @@ There are no aliases for this utility.
 <br />
 
 ## Binary
-A utility that converts text into binary.
+A utility that converts text into binary and vice versa.
 
 This utility detects if text is binary or not and then changes it accordingly.
 
@@ -211,11 +214,20 @@ Example: `binary 1101000 1100101 1101100 1101100 1101111 00100000 1110111 110111
 
 Example 2: `binary hello world` returns "1101000 1100101 1101100 1101100 1101111 00100000 1110111 1101111 1110010 1101100 1100100".
 
-This utility is not supposed by [Format](#format).
-
 There are no aliases for this utility.
 
 <br />
+
+## Hexadecimal
+A utility that converts text into hexa decimal and vice versa.
+
+This utility detects if all text is 2 letters, starts with a number and ends with a letter from `a` to `f`. If all conditions listed are met, then the utility will convert the hexadecimal into regular text. And if not, then you will get hexadecimal.
+
+Example: `hexadecimal hello world` returns "68 65 6c 6c 6f 20 77 6f 72 6c 64".
+
+Example 2: `hexadecimal 68 65 6c 6c 6f 20 77 6f 72 6c 64` returns "hello world".
+
+Aliases: `hexa`
 
 ## Spam
 A more interesting utility.
