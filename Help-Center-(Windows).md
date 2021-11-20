@@ -42,6 +42,7 @@ In the first one, we see that pressing F8 selects the entire thing, making it ba
 | [Spoilerspam](#spoilerspam) | Turns each induvidual letter into a spoiler. (For Discord) |
 | [Copypaste](#copypaste) | Copies annoying-to-get characters to the clipboard. |
 | [Emojify](#emojify) | Turns each letter into an emoji (For Discord) |
+| [Randchar](#randchar) | Generates a set number of random characters. |
 | [Binary](#binary) | Turns text into binary characters and vice versa. |
 | [Hexadecimal](#hexadecimal) | Turns text into hexadecimal and vice versa. |
 | [Spam](#spam) | Types text repeatedly. |
@@ -205,6 +206,15 @@ There are no aliases for this utility.
 
 <br />
 
+## Randchar
+A utility that generates a set amount of random characters.
+
+Example: `randchar 15` will generate 15 random characters. Like: QIDsmpmIpQSVvgG
+
+There are no aliases for this utility.
+
+<br />
+
 ## Binary
 A utility that converts text into binary and vice versa.
 
@@ -228,6 +238,8 @@ Example: `hexadecimal hello world` returns "68 65 6c 6c 6f 20 77 6f 72 6c 64".
 Example 2: `hexadecimal 68 65 6c 6c 6f 20 77 6f 72 6c 64` returns "hello world".
 
 Aliases: `hexa`
+
+<br />
 
 ## Spam
 A more interesting utility.
