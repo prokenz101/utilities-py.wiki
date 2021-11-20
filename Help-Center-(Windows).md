@@ -1,10 +1,10 @@
-# Utilities Help Center (Windows)
+## Welcome to the Utilities help center!
 
-Aha, so you have stumbled upon the utilities help center. If you don't know how to use a certain utility, maybe one of these links should help you out.
+This help center is only for the windows version of utilities. If you were looking for a linux one then tough luck because it doesn't exist yet.
 
-And if you were unaware, utilities is also dependent on 4 modules.
+You can look through at table of utilities commands [here](#current-utilities).
 
-They are: [pyperclip](https://pypi.org/project/pyperclip/), [pyautogui](https://pypi.org/project/PyAutoGUI/), [win10toast](https://pypi.org/project/win10toast/) and [numpy](https://pypi.org/project/numpy/)
+If you are still confused then you can contact me on discord [here](#Got-any-Doubts).
 
 ## Notes:
 Here are just some quick notes for you to read before you start playing around and going ham with utilities.
