@@ -56,7 +56,9 @@ In the first one, we see that pressing F8 selects the entire thing, making it ba
 | [Flip](#flip) | Flips text. hello -> ollǝɥ |
 | [Exponent](#exponent) | Turns numbers and letters into exponents. |
 | [Remind](#remind) | A basic reminder. |
-| [Title](#title) | Turns Each First Letter Into Capital Letter |
+| [Title](#title) | Turns Each First Letter Into Capital Letter. |
+| [Uppercase](#uppercase) | TURNS EVERY LETTER INTO UPPERCASE!!! |
+| [Lowercase](#lowercase) | turns every uppercase letter into lowercase... |
 | [ArrowMouse](#arrowmouse) | Lets you move mouse pointer using arrow keys. |
 | [Format](#format) | Formats a sentence with other utilities. |
 | [Cube Root](#cube-root) | Finds cube root of a number. |
@@ -390,6 +392,22 @@ Example: `title hello how are you doing` returns "Hello How Are You Doing"
 There are no aliases for this utility.
 
 <br />
+
+## Uppercase
+An extremely simple utility that turns all lowercase text into uppercase.
+
+Example: `uppercase hello world` returns "HELLO WORLD".
+
+Aliases: `upper`
+
+<br />
+
+## Lowercase
+Another extremely simple utility that converts all uppercase text into lowercase.
+
+Example: `lowercase HELLO WORLD` returns "hello world".
+
+Aliases: `lower`
 
 ## Arrowmouse
 A utility that starts an autohotkey, allowing you to move your mouse using the arrow keys on your keyboard.
