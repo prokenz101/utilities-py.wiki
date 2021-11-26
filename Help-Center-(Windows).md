@@ -65,6 +65,7 @@ In the first one, we see that pressing F8 selects the entire thing, making it ba
 | [Fraction](#fraction) | Generates a fraction. 1/2 -> ¹⁄₂ |
 | [Randnum](#randnum) | Generates a random number from two start and end points. |
 | [Factorial](#factorial)| Finds the factorial of a number. | 
+| [CommaSeperator](#CommaSeperator) | Adds commas to numbers. 120000 -> 120,000 |
 
 <br />
 
@@ -496,6 +497,17 @@ Example: `factorial 15` returns 1307674368000.
 This utility makes use of the `factorial()` function in the `math` module.
 
 There are no aliases for this utility.
+
+<br />
+
+## CommaSeperator
+A utility that adds commas to a number. This follows the international system of numbers where commas are placed every 3 numbers.
+
+Example: `commaseperator 123456789` returns 123,456,789.
+
+Aliases: `cms`
+
+<br />
 
 ## Got any Doubts?
 Feel free to contact me on discord.
