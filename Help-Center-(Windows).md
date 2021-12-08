@@ -391,7 +391,7 @@ There are no aliases for this utility.
 
 This utility flips letters. There's not much more to it than that.
 
-
+Supported Versions: <img src="https://github.com/prokenz101/utilities/blob/main/media/python 24x24.png"/> <img src="https://github.com/prokenz101/utilities/blob/main/media/csharp 24x24.png"/>
 
 Example: `flip do a flip!` returns !dᴉlɟ ɐ op. (It also reverses the text.)
 
