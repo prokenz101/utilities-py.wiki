@@ -470,6 +470,8 @@ Aliases: `lower`
 ## Arrowmouse
 A utility that starts an autohotkey, allowing you to move your mouse using the arrow keys on your keyboard.
 
+Supported Versions: <img src="https://github.com/prokenz101/utilities/blob/main/media/python 24x24.png"/>
+
 Syntax: `arrowmouse {enable or disable}`
 
 There are no aliases for this utility.
@@ -561,7 +563,7 @@ Aliases: `fc`
 ## Randnum
 A utility that generates a random number, similar to the [random number generator](https://www.google.com/search?q=random+number+generator) that you find on google.
 
-Supported Versions: <img src="https://github.com/prokenz101/utilities/blob/main/media/python 24x24.png"/> <img src="https://github.com/prokenz101/utilities/blob/main/media/csharp 24x24.png"/>
+Supported Versions: <img src="https://github.com/prokenz101/utilities/blob/main/media/python 24x24.png"/>
 
 Syntax: `randnum <first number>, <second number>`
 
@@ -578,7 +580,7 @@ Aliases: `randint`
 ## Factorial
 A utility that finds the factorial of a number. If you don't know what a factorial is, then read [this](https://en.wikipedia.org/wiki/Factorial).
 
-Supported Versions: <img src="https://github.com/prokenz101/utilities/blob/main/media/python 24x24.png"/> <img src="https://github.com/prokenz101/utilities/blob/main/media/csharp 24x24.png"/>
+Supported Versions: <img src="https://github.com/prokenz101/utilities/blob/main/media/python 24x24.png"/>
 
 Syntax: `factorial <number>`
 
@@ -593,7 +595,7 @@ There are no aliases for this utility.
 ## CommaSeperator
 A utility that adds commas to a number. This follows the international system of numbers where commas are placed every 3 numbers.
 
-Supported Versions: <img src="https://github.com/prokenz101/utilities/blob/main/media/python 24x24.png"/> <img src="https://github.com/prokenz101/utilities/blob/main/media/csharp 24x24.png"/>
+Supported Versions: <img src="https://github.com/prokenz101/utilities/blob/main/media/python 24x24.png"/>
 
 Example: `commaseperator 123456789` returns 123,456,789.
 
