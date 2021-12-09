@@ -41,7 +41,7 @@ There is no Shift + F8 thing here, but I might add that later on.
 | [Google Search](#google-search) | Searches google. | <img src="https://github.com/prokenz101/utilities/blob/main/media/python 24x24.png"/> <img src="https://github.com/prokenz101/utilities/blob/main/media/csharp 24x24.png"/> |
 | [Youtube Search](#youtube-search) | Searches youtube. | <img src="https://github.com/prokenz101/utilities/blob/main/media/python 24x24.png"/> <img src="https://github.com/prokenz101/utilities/blob/main/media/csharp 24x24.png"/> |
 | [Google Images Search](#google-images-search) | Searches google images. | <img src="https://github.com/prokenz101/utilities/blob/main/media/python 24x24.png"/> <img src="https://github.com/prokenz101/utilities/blob/main/media/csharp 24x24.png"/> |
-| [Translate](#translate) | Translates text via google translate. | <img src="https://github.com/prokenz101/utilities/blob/main/media/python 24x24.png"/> |
+| [Translate](#translate) | Translates text via google translate. | <img src="https://github.com/prokenz101/utilities/blob/main/media/python 24x24.png"/>  <img src="https://github.com/prokenz101/utilities/blob/main/media/csharp 24x24.png"/>|
 | [Spacer](#spacer) | Spaces out text -> h e l l o. | <img src="https://github.com/prokenz101/utilities/blob/main/media/python 24x24.png"/> <img src="https://github.com/prokenz101/utilities/blob/main/media/csharp 24x24.png"/> |
 | [Sarcasm](#sarcasm) | Randomly switches case, lIkE ThIs | <img src="https://github.com/prokenz101/utilities/blob/main/media/python 24x24.png"/> <img src="https://github.com/prokenz101/utilities/blob/main/media/csharp 24x24.png"/> |
 | [Spoilerspam](#spoilerspam) | Turns each induvidual letter into a spoiler. (For Discord) | <img src="https://github.com/prokenz101/utilities/blob/main/media/python 24x24.png"/> <img src="https://github.com/prokenz101/utilities/blob/main/media/csharp 24x24.png"/> |
@@ -117,7 +117,7 @@ There are no aliases for this utility.
 ## Translate
 A utility which searches google translate. Prefix is `translate`.
 
-Supported Versions: <img src="https://github.com/prokenz101/utilities/blob/main/media/python 24x24.png"/>
+Supported Versions: <img src="https://github.com/prokenz101/utilities/blob/main/media/python 24x24.png"/> <img src="https://github.com/prokenz101/utilities/blob/main/media/csharp 24x24.png"/>
 
 Syntax: `translate <language> <query>`
 
