@@ -1,6 +1,6 @@
 ## Welcome to the Utilities help center!
 
-This help center is only for the windows version of [utilities](https://github.com/prokenz101/utilities) and [utilities-cs](https://github.com/prokenz101/utilities-cs). If you were looking for a linux one then tough luck because it doesn't exist yet.
+This help center is only for the windows version of [utilities-py](https://github.com/prokenz101/utilities-py) and [utilities-cs](https://github.com/prokenz101/utilities-cs). If you were looking for a helpcenter for the linux version of utilities-py, then tough luck because it doesn't exist yet.
 
 If you are coming here from the C# version of utilities, then please make sure you only check commands that are supported by C#. You can find a logo of C# on every command under the "Supported Versions" if it is supported, or you can look through the table of all commands, which shows said logo.
 
@@ -13,20 +13,20 @@ Here are just some quick notes for you to read before you start playing around a
 
 2. Follow correct syntax. If you intentionally try and mess with the syntax of commands like autoclick, then there will be bugs. Most commands are able to handle running commands with no arguments like running just `copypaste` with no key, but some commands like autoclick aren't able to do that. (Although the C# version of autoclick does not mind if you pass parameters wrongly, it will just error and do nothing.)
 
-3. Bugs. If you find a bug, you are very much requested to post it in the [issues](https://github.com/prokenz101/utilities/issues) page of the repository. I'll try and fix it as soon as possible, but no promises.
+3. Bugs. If you find a bug, you are very much requested to post it in the **issues** page of the repository. I'll try and fix it as soon as possible, but no promises.
 
 <br />
 
 ## Use (Python):
 Type your command and press F8.
 
-**Alternatively**, you can use Shift + F8 if you don't want utilities to press Ctrl + A.
+**Alternatively**, you can use Shift + F8 if you don't want utilities-py to press Ctrl + A.
 
 The video might be able to explain a bit better:
 
-<img src="https://github.com/prokenz101/utilities/blob/main/media/shiftF8showcase.gif"/>
+<img src="https://github.com/prokenz101/utilities-py/blob/main/media/shiftF8showcase.gif"/>
 
-In the first one, we see that pressing F8 selects the entire thing, making it basically useless. But in the second one, we select the command for utilities to run and then press shift + F8.
+In the first one, we see that pressing F8 selects the entire thing, making it basically useless. But in the second one, we select the command for utilities-py to run and then press shift + F8.
 
 ## Use (C#):
 Type your command and press Ctrl + F8.
@@ -38,41 +38,41 @@ There is no Shift + F8 thing here, but I might add that later on.
 ## Current Utilities:
 | Utility                              | Summary | Supported Versions |
 ---|---|:-:|
-| [Google Search](#google-search) | Searches google. | <img src="https://github.com/prokenz101/utilities/blob/main/media/python 24x24.png"/> <img src="https://github.com/prokenz101/utilities/blob/main/media/csharp 24x24.png"/> |
-| [Youtube Search](#youtube-search) | Searches youtube. | <img src="https://github.com/prokenz101/utilities/blob/main/media/python 24x24.png"/> <img src="https://github.com/prokenz101/utilities/blob/main/media/csharp 24x24.png"/> |
-| [Google Images Search](#google-images-search) | Searches google images. | <img src="https://github.com/prokenz101/utilities/blob/main/media/python 24x24.png"/> <img src="https://github.com/prokenz101/utilities/blob/main/media/csharp 24x24.png"/> |
-| [Translate](#translate) | Translates text via google translate. | <img src="https://github.com/prokenz101/utilities/blob/main/media/python 24x24.png"/>  <img src="https://github.com/prokenz101/utilities/blob/main/media/csharp 24x24.png"/>|
-| [Spacer](#spacer) | Spaces out text -> h e l l o. | <img src="https://github.com/prokenz101/utilities/blob/main/media/python 24x24.png"/> <img src="https://github.com/prokenz101/utilities/blob/main/media/csharp 24x24.png"/> |
-| [Sarcasm](#sarcasm) | Randomly switches case, lIkE ThIs | <img src="https://github.com/prokenz101/utilities/blob/main/media/python 24x24.png"/> <img src="https://github.com/prokenz101/utilities/blob/main/media/csharp 24x24.png"/> |
-| [Spoilerspam](#spoilerspam) | Turns each induvidual letter into a spoiler. (For Discord) | <img src="https://github.com/prokenz101/utilities/blob/main/media/python 24x24.png"/> <img src="https://github.com/prokenz101/utilities/blob/main/media/csharp 24x24.png"/> |
-| [Copypaste](#copypaste) | Copies annoying-to-get characters to the clipboard. | <img src="https://github.com/prokenz101/utilities/blob/main/media/python 24x24.png"/> <img src="https://github.com/prokenz101/utilities/blob/main/media/csharp 24x24.png"/> |
-| [Emojify](#emojify) | Turns each letter into an emoji (For Discord) | <img src="https://github.com/prokenz101/utilities/blob/main/media/python 24x24.png"/> |
-| [Randchar](#randchar) | Generates a set number of random characters. | <img src="https://github.com/prokenz101/utilities/blob/main/media/python 24x24.png"/> |
-| [Binary](#binary) | Turns text into binary characters and vice versa. | <img src="https://github.com/prokenz101/utilities/blob/main/media/python 24x24.png"/> <img src="https://github.com/prokenz101/utilities/blob/main/media/csharp 24x24.png"/> |
-| [Hexadecimal](#hexadecimal) | Turns text into hexadecimal and vice versa. | <img src="https://github.com/prokenz101/utilities/blob/main/media/python 24x24.png"/> |
-| [Spam](#spam) | Types text repeatedly. | <img src="https://github.com/prokenz101/utilities/blob/main/media/python 24x24.png"/> |
-| [Autoclick](#autoclick) | An autoclicker. | <img src="https://github.com/prokenz101/utilities/blob/main/media/python 24x24.png"/> <img src="https://github.com/prokenz101/utilities/blob/main/media/csharp 24x24.png"/> |
-| [TapeMouse](#tapemouse) | Holds down a specific mouse button. | <img src="https://github.com/prokenz101/utilities/blob/main/media/python 24x24.png"/> |
-| [Reverse](#reverse) | Reverses text, like this -> siht ekil | <img src="https://github.com/prokenz101/utilities/blob/main/media/python 24x24.png"/> <img src="https://github.com/prokenz101/utilities/blob/main/media/csharp 24x24.png"/> |
-| [Bubble](#bubble) | Turns text into bubbletext -> ⓛⓘⓚⓔ ⓣⓗⓘⓢ | <img src="https://github.com/prokenz101/utilities/blob/main/media/python 24x24.png"/> <img src="https://github.com/prokenz101/utilities/blob/main/media/csharp 24x24.png"/> |
-| [DoubleStruck](#doublestruck) | Converts letters into doublestruck -> 𝕙𝕖𝕝𝕝𝕠 | <img src="https://github.com/prokenz101/utilities/blob/main/media/python 24x24.png"/> <img src="https://github.com/prokenz101/utilities/blob/main/media/csharp 24x24.png"/> |
-| [Cursive](#cursive) | Converts letters into cursive -> 𝓱𝓮𝓵𝓵𝓸 | <img src="https://github.com/prokenz101/utilities/blob/main/media/python 24x24.png"/> <img src="https://github.com/prokenz101/utilities/blob/main/media/csharp 24x24.png"/> |
-| [Creepy](#creepy) | Converts letters into creepy text -> h̴̜̕ḗ̸̫̽l̸͔̠̝̪̯͇͐̓͆l̸͔̠̝̪̯͇͐̓͆o̵̧̜̖͈̲͔͂͋́͝ | <img src="https://github.com/prokenz101/utilities/blob/main/media/python 24x24.png"/> <img src="https://github.com/prokenz101/utilities/blob/main/media/csharp 24x24.png"/> |
-| [Flip](#flip) | Flips text. hello -> ollǝɥ | <img src="https://github.com/prokenz101/utilities/blob/main/media/python 24x24.png"/> <img src="https://github.com/prokenz101/utilities/blob/main/media/csharp 24x24.png"/> |
-| [Exponent](#exponent) | Turns numbers and letters into exponents. | <img src="https://github.com/prokenz101/utilities/blob/main/media/python 24x24.png"/> <img src="https://github.com/prokenz101/utilities/blob/main/media/csharp 24x24.png"/> |
-| [Remind](#remind) | A basic reminder. | <img src="https://github.com/prokenz101/utilities/blob/main/media/python 24x24.png"/> |
-| [Title](#title) | Turns Each First Letter Into Capital Letter. | <img src="https://github.com/prokenz101/utilities/blob/main/media/python 24x24.png"/> |
-| [Uppercase](#uppercase) | TURNS EVERY LETTER INTO UPPERCASE!!! | <img src="https://github.com/prokenz101/utilities/blob/main/media/python 24x24.png"/> <img src="https://github.com/prokenz101/utilities/blob/main/media/csharp 24x24.png"/> |
-| [Lowercase](#lowercase) | turns every uppercase letter into lowercase... | <img src="https://github.com/prokenz101/utilities/blob/main/media/python 24x24.png"/> <img src="https://github.com/prokenz101/utilities/blob/main/media/csharp 24x24.png"/> |
-| [ArrowMouse](#arrowmouse) | Lets you move mouse pointer using arrow keys. | <img src="https://github.com/prokenz101/utilities/blob/main/media/python 24x24.png"/> |
-| [Format](#format) | Formats a sentence with other utilities. | <img src="https://github.com/prokenz101/utilities/blob/main/media/python 24x24.png"/> |
-| [Cube Root](#cube-root) | Finds cube root of a number. | <img src="https://github.com/prokenz101/utilities/blob/main/media/python 24x24.png"/> |
-| [HCF](#hcf) | Finds HCF of numbers. | <img src="https://github.com/prokenz101/utilities/blob/main/media/python 24x24.png"/> <img src="https://github.com/prokenz101/utilities/blob/main/media/csharp 24x24.png"/> |
-| [LCM](#lcm) | Finds LCM of numbers. | <img src="https://github.com/prokenz101/utilities/blob/main/media/python 24x24.png"/> <img src="https://github.com/prokenz101/utilities/blob/main/media/csharp 24x24.png"/> |
-| [Fraction](#fraction) | Generates a fraction. 1/2 -> ¹⁄₂ | <img src="https://github.com/prokenz101/utilities/blob/main/media/python 24x24.png"/> <img src="https://github.com/prokenz101/utilities/blob/main/media/csharp 24x24.png"/> |
-| [Randnum](#randnum) | Generates a random number from two start and end points. | <img src="https://github.com/prokenz101/utilities/blob/main/media/python 24x24.png"/> |
-| [Factorial](#factorial)| Finds the factorial of a number. |  <img src="https://github.com/prokenz101/utilities/blob/main/media/python 24x24.png"/> |
-| [CommaSeperator](#CommaSeperator) | Adds commas to every 3rd digit of a number. 120000 -> 120,000 | <img src="https://github.com/prokenz101/utilities/blob/main/media/python 24x24.png"/> |
+| [Google Search](#google-search) | Searches google. | <img src="https://github.com/prokenz101/utilities-py/blob/main/media/python 24x24.png"/> <img src="https://github.com/prokenz101/utilities-py/blob/main/media/csharp 24x24.png"/> |
+| [Youtube Search](#youtube-search) | Searches youtube. | <img src="https://github.com/prokenz101/utilities-py/blob/main/media/python 24x24.png"/> <img src="https://github.com/prokenz101/utilities-py/blob/main/media/csharp 24x24.png"/> |
+| [Google Images Search](#google-images-search) | Searches google images. | <img src="https://github.com/prokenz101/utilities-py/blob/main/media/python 24x24.png"/> <img src="https://github.com/prokenz101/utilities-py/blob/main/media/csharp 24x24.png"/> |
+| [Translate](#translate) | Translates text via google translate. | <img src="https://github.com/prokenz101/utilities-py/blob/main/media/python 24x24.png"/>  <img src="https://github.com/prokenz101/utilities-py/blob/main/media/csharp 24x24.png"/>|
+| [Spacer](#spacer) | Spaces out text -> h e l l o. | <img src="https://github.com/prokenz101/utilities-py/blob/main/media/python 24x24.png"/> <img src="https://github.com/prokenz101/utilities-py/blob/main/media/csharp 24x24.png"/> |
+| [Sarcasm](#sarcasm) | Randomly switches case, lIkE ThIs | <img src="https://github.com/prokenz101/utilities-py/blob/main/media/python 24x24.png"/> <img src="https://github.com/prokenz101/utilities-py/blob/main/media/csharp 24x24.png"/> |
+| [Spoilerspam](#spoilerspam) | Turns each induvidual letter into a spoiler. (For Discord) | <img src="https://github.com/prokenz101/utilities-py/blob/main/media/python 24x24.png"/> <img src="https://github.com/prokenz101/utilities-py/blob/main/media/csharp 24x24.png"/> |
+| [Copypaste](#copypaste) | Copies annoying-to-get characters to the clipboard. | <img src="https://github.com/prokenz101/utilities-py/blob/main/media/python 24x24.png"/> <img src="https://github.com/prokenz101/utilities-py/blob/main/media/csharp 24x24.png"/> |
+| [Emojify](#emojify) | Turns each letter into an emoji (For Discord) | <img src="https://github.com/prokenz101/utilities-py/blob/main/media/python 24x24.png"/> |
+| [Randchar](#randchar) | Generates a set number of random characters. | <img src="https://github.com/prokenz101/utilities-py/blob/main/media/python 24x24.png"/> |
+| [Binary](#binary) | Turns text into binary characters and vice versa. | <img src="https://github.com/prokenz101/utilities-py/blob/main/media/python 24x24.png"/> <img src="https://github.com/prokenz101/utilities-py/blob/main/media/csharp 24x24.png"/> |
+| [Hexadecimal](#hexadecimal) | Turns text into hexadecimal and vice versa. | <img src="https://github.com/prokenz101/utilities-py/blob/main/media/python 24x24.png"/> |
+| [Spam](#spam) | Types text repeatedly. | <img src="https://github.com/prokenz101/utilities-py/blob/main/media/python 24x24.png"/> |
+| [Autoclick](#autoclick) | An autoclicker. | <img src="https://github.com/prokenz101/utilities-py/blob/main/media/python 24x24.png"/> <img src="https://github.com/prokenz101/utilities-py/blob/main/media/csharp 24x24.png"/> |
+| [TapeMouse](#tapemouse) | Holds down a specific mouse button. | <img src="https://github.com/prokenz101/utilities-py/blob/main/media/python 24x24.png"/> |
+| [Reverse](#reverse) | Reverses text, like this -> siht ekil | <img src="https://github.com/prokenz101/utilities-py/blob/main/media/python 24x24.png"/> <img src="https://github.com/prokenz101/utilities-py/blob/main/media/csharp 24x24.png"/> |
+| [Bubble](#bubble) | Turns text into bubbletext -> ⓛⓘⓚⓔ ⓣⓗⓘⓢ | <img src="https://github.com/prokenz101/utilities-py/blob/main/media/python 24x24.png"/> <img src="https://github.com/prokenz101/utilities-py/blob/main/media/csharp 24x24.png"/> |
+| [DoubleStruck](#doublestruck) | Converts letters into doublestruck -> 𝕙𝕖𝕝𝕝𝕠 | <img src="https://github.com/prokenz101/utilities-py/blob/main/media/python 24x24.png"/> <img src="https://github.com/prokenz101/utilities-py/blob/main/media/csharp 24x24.png"/> |
+| [Cursive](#cursive) | Converts letters into cursive -> 𝓱𝓮𝓵𝓵𝓸 | <img src="https://github.com/prokenz101/utilities-py/blob/main/media/python 24x24.png"/> <img src="https://github.com/prokenz101/utilities-py/blob/main/media/csharp 24x24.png"/> |
+| [Creepy](#creepy) | Converts letters into creepy text -> h̴̜̕ḗ̸̫̽l̸͔̠̝̪̯͇͐̓͆l̸͔̠̝̪̯͇͐̓͆o̵̧̜̖͈̲͔͂͋́͝ | <img src="https://github.com/prokenz101/utilities-py/blob/main/media/python 24x24.png"/> <img src="https://github.com/prokenz101/utilities-py/blob/main/media/csharp 24x24.png"/> |
+| [Flip](#flip) | Flips text. hello -> ollǝɥ | <img src="https://github.com/prokenz101/utilities-py/blob/main/media/python 24x24.png"/> <img src="https://github.com/prokenz101/utilities-py/blob/main/media/csharp 24x24.png"/> |
+| [Exponent](#exponent) | Turns numbers and letters into exponents. | <img src="https://github.com/prokenz101/utilities-py/blob/main/media/python 24x24.png"/> <img src="https://github.com/prokenz101/utilities-py/blob/main/media/csharp 24x24.png"/> |
+| [Remind](#remind) | A basic reminder. | <img src="https://github.com/prokenz101/utilities-py/blob/main/media/python 24x24.png"/> |
+| [Title](#title) | Turns Each First Letter Into Capital Letter. | <img src="https://github.com/prokenz101/utilities-py/blob/main/media/python 24x24.png"/> |
+| [Uppercase](#uppercase) | TURNS EVERY LETTER INTO UPPERCASE!!! | <img src="https://github.com/prokenz101/utilities-py/blob/main/media/python 24x24.png"/> <img src="https://github.com/prokenz101/utilities-py/blob/main/media/csharp 24x24.png"/> |
+| [Lowercase](#lowercase) | turns every uppercase letter into lowercase... | <img src="https://github.com/prokenz101/utilities-py/blob/main/media/python 24x24.png"/> <img src="https://github.com/prokenz101/utilities-py/blob/main/media/csharp 24x24.png"/> |
+| [ArrowMouse](#arrowmouse) | Lets you move mouse pointer using arrow keys. | <img src="https://github.com/prokenz101/utilities-py/blob/main/media/python 24x24.png"/> |
+| [Format](#format) | Formats a sentence with other utilities. | <img src="https://github.com/prokenz101/utilities-py/blob/main/media/python 24x24.png"/> |
+| [Cube Root](#cube-root) | Finds cube root of a number. | <img src="https://github.com/prokenz101/utilities-py/blob/main/media/python 24x24.png"/> |
+| [HCF](#hcf) | Finds HCF of numbers. | <img src="https://github.com/prokenz101/utilities-py/blob/main/media/python 24x24.png"/> <img src="https://github.com/prokenz101/utilities-py/blob/main/media/csharp 24x24.png"/> |
+| [LCM](#lcm) | Finds LCM of numbers. | <img src="https://github.com/prokenz101/utilities-py/blob/main/media/python 24x24.png"/> <img src="https://github.com/prokenz101/utilities-py/blob/main/media/csharp 24x24.png"/> |
+| [Fraction](#fraction) | Generates a fraction. 1/2 -> ¹⁄₂ | <img src="https://github.com/prokenz101/utilities-py/blob/main/media/python 24x24.png"/> <img src="https://github.com/prokenz101/utilities-py/blob/main/media/csharp 24x24.png"/> |
+| [Randnum](#randnum) | Generates a random number from two start and end points. | <img src="https://github.com/prokenz101/utilities-py/blob/main/media/python 24x24.png"/> |
+| [Factorial](#factorial)| Finds the factorial of a number. |  <img src="https://github.com/prokenz101/utilities-py/blob/main/media/python 24x24.png"/> |
+| [CommaSeperator](#CommaSeperator) | Adds commas to every 3rd digit of a number. 120000 -> 120,000 | <img src="https://github.com/prokenz101/utilities-py/blob/main/media/python 24x24.png"/> |
 
 <br />
 
@@ -81,7 +81,7 @@ There is no Shift + F8 thing here, but I might add that later on.
 ## Google Search 
 A simple utility which searches google. Prefix is `- `.
 
-Supported Versions: <img src="https://github.com/prokenz101/utilities/blob/main/media/python 24x24.png"/> <img src="https://github.com/prokenz101/utilities/blob/main/media/csharp 24x24.png"/>
+Supported Versions: <img src="https://github.com/prokenz101/utilities-py/blob/main/media/python 24x24.png"/> <img src="https://github.com/prokenz101/utilities-py/blob/main/media/csharp 24x24.png"/>
 
 Note: There must be a space in between the `-` and the search query.
 
@@ -94,10 +94,9 @@ There are no aliases for this utility.
 ## Youtube Search
 A utility which searches youtube, similar to google search. Prefix is `youtube`.
 
-Supported Versions: <img src="https://github.com/prokenz101/utilities/blob/main/media/python 24x24.png"/> <img src="https://github.com/prokenz101/utilities/blob/main/media/csharp 24x24.png"/>
+Supported Versions: <img src="https://github.com/prokenz101/utilities-py/blob/main/media/python 24x24.png"/> <img src="https://github.com/prokenz101/utilities-py/blob/main/media/csharp 24x24.png"/>
 
 Example: `youtube drinking amoung us potion at 3 am` searches [that](https://www.youtube.com/watch?v=dQw4w9WgXcQ) in youtube.
-
 
 Aliases: `yt`
 
@@ -108,7 +107,7 @@ A utility which searches google images. Prefix is `images`.
 
 Example: `images landscape` opens google images with landscape in the search bar.
 
-Supported Versions: <img src="https://github.com/prokenz101/utilities/blob/main/media/python 24x24.png"/> <img src="https://github.com/prokenz101/utilities/blob/main/media/csharp 24x24.png"/>
+Supported Versions: <img src="https://github.com/prokenz101/utilities-py/blob/main/media/python 24x24.png"/> <img src="https://github.com/prokenz101/utilities-py/blob/main/media/csharp 24x24.png"/>
 
 There are no aliases for this utility.
 
@@ -117,7 +116,7 @@ There are no aliases for this utility.
 ## Translate
 A utility which searches google translate. Prefix is `translate`.
 
-Supported Versions: <img src="https://github.com/prokenz101/utilities/blob/main/media/python 24x24.png"/> <img src="https://github.com/prokenz101/utilities/blob/main/media/csharp 24x24.png"/>
+Supported Versions: <img src="https://github.com/prokenz101/utilities-py/blob/main/media/python 24x24.png"/> <img src="https://github.com/prokenz101/utilities-py/blob/main/media/csharp 24x24.png"/>
 
 Syntax: `translate <language> <query>`
 
@@ -135,7 +134,7 @@ There are no aliases for this utility.
 ## Spacer
 A utility that spaces out your text.
 
-Supported Versions: <img src="https://github.com/prokenz101/utilities/blob/main/media/python 24x24.png"/> <img src="https://github.com/prokenz101/utilities/blob/main/media/csharp 24x24.png"/>
+Supported Versions: <img src="https://github.com/prokenz101/utilities-py/blob/main/media/python 24x24.png"/> <img src="https://github.com/prokenz101/utilities-py/blob/main/media/csharp 24x24.png"/>
 
 Example: `spacer hello world` returns h e l l o   w o r l d
 
@@ -144,7 +143,7 @@ There are no aliases for this utility.
 ## Sarcasm
 Utility which alternates your text from uppercase to lowercase.
 
-Supported Versions: <img src="https://github.com/prokenz101/utilities/blob/main/media/python 24x24.png"/> <img src="https://github.com/prokenz101/utilities/blob/main/media/csharp 24x24.png"/>
+Supported Versions: <img src="https://github.com/prokenz101/utilities-py/blob/main/media/python 24x24.png"/> <img src="https://github.com/prokenz101/utilities-py/blob/main/media/csharp 24x24.png"/>
 
 Example: `sarcasm hello world!` returns "hElLo wOrLd!"
 
@@ -155,7 +154,7 @@ There are no aliases for this utility.
 ## Spoilerspam
 Utility which adds || before and after a letter to turn it into a spoiler turning each induvidual letter into its own spoiler.
 
-Supported Versions: <img src="https://github.com/prokenz101/utilities/blob/main/media/python 24x24.png"/> <img src="https://github.com/prokenz101/utilities/blob/main/media/csharp 24x24.png"/>
+Supported Versions: <img src="https://github.com/prokenz101/utilities-py/blob/main/media/python 24x24.png"/> <img src="https://github.com/prokenz101/utilities-py/blob/main/media/csharp 24x24.png"/>
 
 This is mostly used in discord to "troll" or annoy your friends.
 
@@ -163,7 +162,7 @@ Example: `spoilerspam hello world` returns ||h||||e||||l||||l||||o|||| ||||w||||
 
 Or this image:
 
-<img src="https://github.com/prokenz101/utilities/blob/main/media/spoilerspamexample.png"/>
+<img src="https://github.com/prokenz101/utilities-py/blob/main/media/spoilerspamexample.png"/>
 
 In this image, we can see that each induvidual letter is its own spoiler.
 
@@ -174,7 +173,7 @@ There are no aliases for this utility.
 ## Copypaste
 A utility used to set your clipboard to characters that are more annoying to get.
 
-Supported Versions: <img src="https://github.com/prokenz101/utilities/blob/main/media/python 24x24.png"/> <img src="https://github.com/prokenz101/utilities/blob/main/media/csharp 24x24.png"/>
+Supported Versions: <img src="https://github.com/prokenz101/utilities-py/blob/main/media/python 24x24.png"/> <img src="https://github.com/prokenz101/utilities-py/blob/main/media/csharp 24x24.png"/>
 
 Example: `cp divide` (the divison symbol) copies ÷ to your clipboard.
 
@@ -218,7 +217,7 @@ Aliases: `cp`
 ## Emojify
 A utility which converts all your text into emojis on discord.
 
-Supported Versions: <img src="https://github.com/prokenz101/utilities/blob/main/media/python 24x24.png"/>
+Supported Versions: <img src="https://github.com/prokenz101/utilities-py/blob/main/media/python 24x24.png"/>
 
 Example: `emojify hello world!` returns 
 ```
@@ -227,7 +226,7 @@ Example: `emojify hello world!` returns
 
 Or this image:
 
-<img src="https://github.com/prokenz101/utilities/blob/main/media/emojifyexample.png"/>
+<img src="https://github.com/prokenz101/utilities-py/blob/main/media/emojifyexample.png"/>
 
 Copypasting that into discord will show all the letters as their own emoji.
 
@@ -238,7 +237,7 @@ There are no aliases for this utility.
 ## Randchar
 A utility that generates a set amount of random characters.
 
-Supported Versions: <img src="https://github.com/prokenz101/utilities/blob/main/media/python 24x24.png"/>
+Supported Versions: <img src="https://github.com/prokenz101/utilities-py/blob/main/media/python 24x24.png"/>
 
 Example: `randchar 15` will generate 15 random characters. Like: QIDsmpmIpQSVvgG
 
@@ -249,7 +248,7 @@ There are no aliases for this utility.
 ## Binary
 A utility that converts text into binary and vice versa.
 
-Supported Versions: <img src="https://github.com/prokenz101/utilities/blob/main/media/python 24x24.png"/> <img src="https://github.com/prokenz101/utilities/blob/main/media/csharp 24x24.png"/>
+Supported Versions: <img src="https://github.com/prokenz101/utilities-py/blob/main/media/python 24x24.png"/> <img src="https://github.com/prokenz101/utilities-py/blob/main/media/csharp 24x24.png"/>
 
 This utility detects if text is binary or not and then changes it accordingly.
 
@@ -265,7 +264,7 @@ There are no aliases for this utility.
 ## Hexadecimal
 A utility that converts text into hexa decimal and vice versa.
 
-Supported Versions: <img src="https://github.com/prokenz101/utilities/blob/main/media/python 24x24.png"/>
+Supported Versions: <img src="https://github.com/prokenz101/utilities-py/blob/main/media/python 24x24.png"/>
 
 This utility detects if all text is 2 letters, starts with a number and ends with a letter from `a` to `f`. If all conditions listed are met, then the utility will convert the hexadecimal into regular text. And if not, then you will get hexadecimal.
 
@@ -280,7 +279,7 @@ Aliases: `hexa`
 ## Spam
 A more interesting utility.
 
-Supported Versions: <img src="https://github.com/prokenz101/utilities/blob/main/media/python 24x24.png"/>
+Supported Versions: <img src="https://github.com/prokenz101/utilities-py/blob/main/media/python 24x24.png"/>
 
 This utility types whatever you ask it to and presses enter a set amount of times at a set interval at a set typing speed. The syntax is a bit complex but easy if you understand it.
 
@@ -303,7 +302,7 @@ There are no aliases for this utility.
 ## Autoclick
 Another interesting utility.
 
-Supported Versions: <img src="https://github.com/prokenz101/utilities/blob/main/media/python 24x24.png"/> <img src="https://github.com/prokenz101/utilities/blob/main/media/csharp 24x24.png"/>
+Supported Versions: <img src="https://github.com/prokenz101/utilities-py/blob/main/media/python 24x24.png"/> <img src="https://github.com/prokenz101/utilities-py/blob/main/media/csharp 24x24.png"/>
 
 This utility uses the mouse and clicks at a set interval, for a set amount of times. The syntax is a bit different to spam's syntax.
 
@@ -322,7 +321,7 @@ There are no aliases for this utility.
 ## TapeMouse
 A simple utility which holds down the mouse button that you specify.
 
-Supported Versions: <img src="https://github.com/prokenz101/utilities/blob/main/media/python 24x24.png"/>
+Supported Versions: <img src="https://github.com/prokenz101/utilities-py/blob/main/media/python 24x24.png"/>
 
 To stop the mouse from being taped down, just click on the mouse button you specified. If you taped the right mouse button, then just right click to stop it.
 
@@ -337,7 +336,7 @@ There are no aliases for this utility.
 ## Reverse
 Another simple utility which reverses text.
 
-Supported Versions: <img src="https://github.com/prokenz101/utilities/blob/main/media/python 24x24.png"/> <img src="https://github.com/prokenz101/utilities/blob/main/media/csharp 24x24.png"/>
+Supported Versions: <img src="https://github.com/prokenz101/utilities-py/blob/main/media/python 24x24.png"/> <img src="https://github.com/prokenz101/utilities-py/blob/main/media/csharp 24x24.png"/>
 
 Example: `reverse hello world` returns "dlrow olleh".
 
@@ -357,7 +356,7 @@ There are no aliases for this utility.
 ## Doublestruck
 A utility similar to bubbletext. This utility turns all letters into their doublestruck form.
 
-Supported Versions: <img src="https://github.com/prokenz101/utilities/blob/main/media/python 24x24.png"/> <img src="https://github.com/prokenz101/utilities/blob/main/media/csharp 24x24.png"/>
+Supported Versions: <img src="https://github.com/prokenz101/utilities-py/blob/main/media/python 24x24.png"/> <img src="https://github.com/prokenz101/utilities-py/blob/main/media/csharp 24x24.png"/>
 
 Example: `doublestruck hello world!` returns 𝕙𝕖𝕝𝕝𝕠 𝕨𝕠𝕣𝕝𝕕!
 
@@ -368,7 +367,7 @@ Aliases: `dbs`
 ## Cursive
 Another utility similar to bubbletext and doublestruck. This one turns all letters into cursive letters.
 
-Supported Versions: <img src="https://github.com/prokenz101/utilities/blob/main/media/python 24x24.png"/> <img src="https://github.com/prokenz101/utilities/blob/main/media/csharp 24x24.png"/>
+Supported Versions: <img src="https://github.com/prokenz101/utilities-py/blob/main/media/python 24x24.png"/> <img src="https://github.com/prokenz101/utilities-py/blob/main/media/csharp 24x24.png"/>
 
 Example: `cursive hello world!` returns 𝓱𝓮𝓵𝓵𝓸 𝔀𝓸𝓻𝓵𝓭!
 
@@ -379,7 +378,7 @@ There are no aliases for this utility.
 ## Creepy
 Another utility similar to cursive, doublestruck etc. This one turns all letters into creepy letters..?
 
-Supported Versions: <img src="https://github.com/prokenz101/utilities/blob/main/media/python 24x24.png"/> <img src="https://github.com/prokenz101/utilities/blob/main/media/csharp 24x24.png"/>
+Supported Versions: <img src="https://github.com/prokenz101/utilities-py/blob/main/media/python 24x24.png"/> <img src="https://github.com/prokenz101/utilities-py/blob/main/media/csharp 24x24.png"/>
 
 Example: `creepy hello world!` returns h̴̜̕ḗ̸̫̽l̸͔̠̝̪̯͇͐̓͆l̸͔̠̝̪̯͇͐̓͆o̵̧̜̖͈̲͔͂͋́͝ w̸͉͂̈́̅̌̊o̵̧̜̖͈̲͔͂͋́͝r̶͍̎l̸͔̠̝̪̯͇͐̓͆d̸͉͛̈́̊̍͘!
 
@@ -392,7 +391,7 @@ There are no aliases for this utility.
 
 This utility flips letters. There's not much more to it than that.
 
-Supported Versions: <img src="https://github.com/prokenz101/utilities/blob/main/media/python 24x24.png"/> <img src="https://github.com/prokenz101/utilities/blob/main/media/csharp 24x24.png"/>
+Supported Versions: <img src="https://github.com/prokenz101/utilities-py/blob/main/media/python 24x24.png"/> <img src="https://github.com/prokenz101/utilities-py/blob/main/media/csharp 24x24.png"/>
 
 Example: `flip do a flip!` returns !dᴉlɟ ɐ op. (It also reverses the text.)
 
@@ -405,7 +404,7 @@ A utility that converts text into its superscript form.
 
 Mostly used for exponents in math, like x². It is the same thing as x^2, but looks fancier.
 
-Supported Versions: <img src="https://github.com/prokenz101/utilities/blob/main/media/python 24x24.png"/> <img src="https://github.com/prokenz101/utilities/blob/main/media/csharp 24x24.png"/>
+Supported Versions: <img src="https://github.com/prokenz101/utilities-py/blob/main/media/python 24x24.png"/> <img src="https://github.com/prokenz101/utilities-py/blob/main/media/csharp 24x24.png"/>
 
 Syntax: `exponent {text or numbers}`
 
@@ -418,7 +417,7 @@ Aliases: `ep`
 ## Remind
 A utility that sends a reminder in the form of a notification.
 
-Supported Versions: <img src="https://github.com/prokenz101/utilities/blob/main/media/python 24x24.png"/>
+Supported Versions: <img src="https://github.com/prokenz101/utilities-py/blob/main/media/python 24x24.png"/>
 
 Units:
 ```
@@ -440,7 +439,7 @@ There are no aliases for this utility.
 ## Title
 A very simple utility that turns the first letter of text to uppercase.
 
-Supported Versions: <img src="https://github.com/prokenz101/utilities/blob/main/media/python 24x24.png"/>
+Supported Versions: <img src="https://github.com/prokenz101/utilities-py/blob/main/media/python 24x24.png"/>
 
 Example: `title hello how are you doing` returns "Hello How Are You Doing"
 
@@ -451,7 +450,7 @@ There are no aliases for this utility.
 ## Uppercase
 An extremely simple utility that turns all lowercase text into uppercase.
 
-Supported Versions: <img src="https://github.com/prokenz101/utilities/blob/main/media/python 24x24.png"/> <img src="https://github.com/prokenz101/utilities/blob/main/media/csharp 24x24.png"/>
+Supported Versions: <img src="https://github.com/prokenz101/utilities-py/blob/main/media/python 24x24.png"/> <img src="https://github.com/prokenz101/utilities-py/blob/main/media/csharp 24x24.png"/>
 
 Example: `uppercase hello world` returns "HELLO WORLD".
 
@@ -462,7 +461,7 @@ Aliases: `upper`
 ## Lowercase
 Another extremely simple utility that converts all uppercase text into lowercase.
 
-Supported Versions: <img src="https://github.com/prokenz101/utilities/blob/main/media/python 24x24.png"/> <img src="https://github.com/prokenz101/utilities/blob/main/media/csharp 24x24.png"/>
+Supported Versions: <img src="https://github.com/prokenz101/utilities-py/blob/main/media/python 24x24.png"/> <img src="https://github.com/prokenz101/utilities-py/blob/main/media/csharp 24x24.png"/>
 
 Example: `lowercase HELLO WORLD` returns "hello world".
 
@@ -471,7 +470,7 @@ Aliases: `lower`
 ## Arrowmouse
 A utility that starts an autohotkey, allowing you to move your mouse using the arrow keys on your keyboard.
 
-Supported Versions: <img src="https://github.com/prokenz101/utilities/blob/main/media/python 24x24.png"/>
+Supported Versions: <img src="https://github.com/prokenz101/utilities-py/blob/main/media/python 24x24.png"/>
 
 Syntax: `arrowmouse {enable or disable}`
 
@@ -482,7 +481,7 @@ There are no aliases for this utility.
 ## Format
 A utility that formats text inside curly braces to utilities.
 
-Supported Versions: <img src="https://github.com/prokenz101/utilities/blob/main/media/python 24x24.png"/>
+Supported Versions: <img src="https://github.com/prokenz101/utilities-py/blob/main/media/python 24x24.png"/>
 
 This one is a bit difficult to explain so I'll just use an example.
 
@@ -507,7 +506,7 @@ There are no aliases for this utility.
 ## Cube Root
 A utility which finds the cube root of a number, sends the answer as a notification and copies it to your clipboard.
 
-Supported Versions: <img src="https://github.com/prokenz101/utilities/blob/main/media/python 24x24.png"/>
+Supported Versions: <img src="https://github.com/prokenz101/utilities-py/blob/main/media/python 24x24.png"/>
 
 This utility does make use of the `cbrt()` function in numpy.
 
@@ -520,7 +519,7 @@ Aliases: `cbrt`
 ## HCF
 A utility that finds the HCF of any amount of numbers.
 
-Supported Versions: <img src="https://github.com/prokenz101/utilities/blob/main/media/python 24x24.png"/> <img src="https://github.com/prokenz101/utilities/blob/main/media/csharp 24x24.png"/>
+Supported Versions: <img src="https://github.com/prokenz101/utilities-py/blob/main/media/python 24x24.png"/> <img src="https://github.com/prokenz101/utilities-py/blob/main/media/csharp 24x24.png"/>
 
 **Note:** Numbers must be seperated with spaces, and no commas.
 
@@ -533,7 +532,7 @@ Aliases: `gcd`
 ## LCM
 A utility that finds the LCM of any amount of numbers.
 
-Supported Versions: <img src="https://github.com/prokenz101/utilities/blob/main/media/python 24x24.png"/> <img src="https://github.com/prokenz101/utilities/blob/main/media/csharp 24x24.png"/>
+Supported Versions: <img src="https://github.com/prokenz101/utilities-py/blob/main/media/python 24x24.png"/> <img src="https://github.com/prokenz101/utilities-py/blob/main/media/csharp 24x24.png"/>
 
 Similar to HCF, numbers must be seperated with spaces, and no commas.
 
@@ -546,7 +545,7 @@ There are no aliases for this utility.
 ## Fraction
 A more complex utility which generates a fraction from a regular divison problem.
 
-Supported Versions: <img src="https://github.com/prokenz101/utilities/blob/main/media/python 24x24.png"/> <img src="https://github.com/prokenz101/utilities/blob/main/media/csharp 24x24.png"/>
+Supported Versions: <img src="https://github.com/prokenz101/utilities-py/blob/main/media/python 24x24.png"/> <img src="https://github.com/prokenz101/utilities-py/blob/main/media/csharp 24x24.png"/>
 
 Example: `fraction pog1/2` returns ᵖᵒᵍ¹⁄₂
 
@@ -564,7 +563,7 @@ Aliases: `fc`
 ## Randnum
 A utility that generates a random number, similar to the [random number generator](https://www.google.com/search?q=random+number+generator) that you find on google.
 
-Supported Versions: <img src="https://github.com/prokenz101/utilities/blob/main/media/python 24x24.png"/>
+Supported Versions: <img src="https://github.com/prokenz101/utilities-py/blob/main/media/python 24x24.png"/>
 
 Syntax: `randnum <first number>, <second number>`
 
@@ -581,7 +580,7 @@ Aliases: `randint`
 ## Factorial
 A utility that finds the factorial of a number. If you don't know what a factorial is, then read [this](https://en.wikipedia.org/wiki/Factorial).
 
-Supported Versions: <img src="https://github.com/prokenz101/utilities/blob/main/media/python 24x24.png"/>
+Supported Versions: <img src="https://github.com/prokenz101/utilities-py/blob/main/media/python 24x24.png"/>
 
 Syntax: `factorial <number>`
 
@@ -596,7 +595,7 @@ There are no aliases for this utility.
 ## CommaSeperator
 A utility that adds commas to a number. This follows the international system of numbers where commas are placed every 3 numbers.
 
-Supported Versions: <img src="https://github.com/prokenz101/utilities/blob/main/media/python 24x24.png"/>
+Supported Versions: <img src="https://github.com/prokenz101/utilities-py/blob/main/media/python 24x24.png"/>
 
 Example: `commaseperator 123456789` returns 123,456,789.
 
