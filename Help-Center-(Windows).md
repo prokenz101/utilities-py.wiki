@@ -48,7 +48,7 @@ There is no Shift + F8 thing here, but I might add that later on.
 | [Copypaste](#copypaste) | Copies annoying-to-get characters to the clipboard. | <img src="https://github.com/prokenz101/utilities/blob/main/media/python 24x24.png"/> <img src="https://github.com/prokenz101/utilities/blob/main/media/csharp 24x24.png"/> |
 | [Emojify](#emojify) | Turns each letter into an emoji (For Discord) | <img src="https://github.com/prokenz101/utilities/blob/main/media/python 24x24.png"/> |
 | [Randchar](#randchar) | Generates a set number of random characters. | <img src="https://github.com/prokenz101/utilities/blob/main/media/python 24x24.png"/> |
-| [Binary](#binary) | Turns text into binary characters and vice versa. | <img src="https://github.com/prokenz101/utilities/blob/main/media/python 24x24.png"/> |
+| [Binary](#binary) | Turns text into binary characters and vice versa. | <img src="https://github.com/prokenz101/utilities/blob/main/media/python 24x24.png"/> <img src="https://github.com/prokenz101/utilities/blob/main/media/csharp 24x24.png"/> |
 | [Hexadecimal](#hexadecimal) | Turns text into hexadecimal and vice versa. | <img src="https://github.com/prokenz101/utilities/blob/main/media/python 24x24.png"/> |
 | [Spam](#spam) | Types text repeatedly. | <img src="https://github.com/prokenz101/utilities/blob/main/media/python 24x24.png"/> |
 | [Autoclick](#autoclick) | An autoclicker. | <img src="https://github.com/prokenz101/utilities/blob/main/media/python 24x24.png"/> <img src="https://github.com/prokenz101/utilities/blob/main/media/csharp 24x24.png"/> |
@@ -249,9 +249,10 @@ There are no aliases for this utility.
 ## Binary
 A utility that converts text into binary and vice versa.
 
-Supported Versions: <img src="https://github.com/prokenz101/utilities/blob/main/media/python 24x24.png"/>
+Supported Versions: <img src="https://github.com/prokenz101/utilities/blob/main/media/python 24x24.png"/> <img src="https://github.com/prokenz101/utilities/blob/main/media/csharp 24x24.png"/>
 
 This utility detects if text is binary or not and then changes it accordingly.
+
 
 Example: `binary 1101000 1100101 1101100 1101100 1101111 00100000 1110111 1101111 1110010 1101100 1100100` returns "hello world".
 
