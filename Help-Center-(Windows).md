@@ -49,7 +49,7 @@ There is no Shift + F8 thing here, but I might add that later on.
 | [Emojify](#emojify) | Turns each letter into an emoji (For Discord) | <img src="https://github.com/prokenz101/utilities-py/blob/main/media/python 24x24.png"/> |
 | [Randchar](#randchar) | Generates a set number of random characters. | <img src="https://github.com/prokenz101/utilities-py/blob/main/media/python 24x24.png"/> |
 | [Binary](#binary) | Turns text into binary characters and vice versa. | <img src="https://github.com/prokenz101/utilities-py/blob/main/media/python 24x24.png"/> <img src="https://github.com/prokenz101/utilities-py/blob/main/media/csharp 24x24.png"/> |
-| [Hexadecimal](#hexadecimal) | Turns text into hexadecimal and vice versa. | <img src="https://github.com/prokenz101/utilities-py/blob/main/media/python 24x24.png"/> |
+| [Hexadecimal](#hexadecimal) | Turns text into hexadecimal and vice versa. | <img src="https://github.com/prokenz101/utilities-py/blob/main/media/python 24x24.png"/> <img src="https://github.com/prokenz101/utilities-py/blob/main/media/csharp 24x24.png"/> |
 | [Spam](#spam) | Types text repeatedly. | <img src="https://github.com/prokenz101/utilities-py/blob/main/media/python 24x24.png"/> |
 | [Autoclick](#autoclick) | An autoclicker. | <img src="https://github.com/prokenz101/utilities-py/blob/main/media/python 24x24.png"/> <img src="https://github.com/prokenz101/utilities-py/blob/main/media/csharp 24x24.png"/> |
 | [TapeMouse](#tapemouse) | Holds down a specific mouse button. | <img src="https://github.com/prokenz101/utilities-py/blob/main/media/python 24x24.png"/> |
@@ -264,7 +264,7 @@ There are no aliases for this utility.
 ## Hexadecimal
 A utility that converts text into hexa decimal and vice versa.
 
-Supported Versions: <img src="https://github.com/prokenz101/utilities-py/blob/main/media/python 24x24.png"/>
+Supported Versions: <img src="https://github.com/prokenz101/utilities-py/blob/main/media/python 24x24.png"/> <img src="https://github.com/prokenz101/utilities-py/blob/main/media/csharp 24x24.png"/>
 
 This utility detects if all text is 2 letters, starts with a number and ends with a letter from `a` to `f`. If all conditions listed are met, then the utility will convert the hexadecimal into regular text. And if not, then you will get hexadecimal.
 
