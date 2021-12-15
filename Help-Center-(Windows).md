@@ -272,7 +272,7 @@ Example: `hexadecimal hello world` returns "68 65 6c 6c 6f 20 77 6f 72 6c 64".
 
 Example 2: `hexadecimal 68 65 6c 6c 6f 20 77 6f 72 6c 64` returns "hello world".
 
-Aliases: `hexa`
+Aliases: `hex`
 
 <br />
 
@@ -346,6 +346,8 @@ There are no aliases for this utility.
 
 ## Bubble
 Another simple utility which turns all letters and numbers into bubbles.
+
+Supported Versions: <img src="https://github.com/prokenz101/utilities-py/blob/main/media/python 24x24.png"/> <img src="https://github.com/prokenz101/utilities-py/blob/main/media/csharp 24x24.png"/>
 
 Example: `bubble hello world 12345` returns ⓗⓔⓛⓛⓞ ⓦⓞⓡⓛⓓ ①②③④⑤.
 
