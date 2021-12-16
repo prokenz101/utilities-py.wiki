@@ -306,7 +306,7 @@ Supported Versions: <img src="https://github.com/prokenz101/utilities-py/blob/ma
 
 This utility uses the mouse and clicks at a set interval, for a set amount of times. The syntax is a bit different to spam's syntax.
 
-If you want to stop the autoclicker, press F7.
+If you want to stop the autoclicker, press F7 for the python version, and Ctrl + F7 for the C# version.
 
 Syntax: `autoclick {interval in milliseconds} {mouse button: left or right} {count}`
 
