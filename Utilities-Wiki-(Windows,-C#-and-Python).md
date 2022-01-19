@@ -2,7 +2,7 @@
 
 This wiki is only for the windows version of [utilities-py](https://github.com/prokenz101/utilities-py) and [utilities-cs](https://github.com/prokenz101/utilities-cs). If you were looking for a wiki for the linux version of utilities-py, then tough luck because it doesn't exist yet.
 
-If you are coming here from the C# version of utilities, then please make sure you only check commands that are supported by C#. You can find a logo of C# on every command under the "Supported Versions" if it is supported, or you can look through the table of all commands, which shows said logo.
+If you are coming here from the C# versspamion of utilities, then please make sure you only check commands that are supported by C#. You can find a logo of C# on every command under the "Supported Versions" if it is supported, or you can look through the table of all commands, which shows said logo.
 
 If you are still confused then you can contact me on discord [here](#Got-any-Doubts).
 
@@ -303,7 +303,7 @@ This utility types whatever you ask it to and presses enter a set amount of time
 
 If you want to stop the spammer, then put your mouse in any corner of the screen while it starts to type, it should give a notification showing that it has stopped spamming.
 
-Syntax: `spam {number} {typing speed} {text} {--interval=int in seconds}
+Syntax: `spam {number} {typing speed} {text} {--interval=int in seconds}`
 
 Example: `spam 10 0.04 hello world! --interval=3` will type "hello world!" 10 times every 3 seconds hitting a letter every 0.04 seconds.
 
