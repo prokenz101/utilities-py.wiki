@@ -50,6 +50,8 @@ There is no Shift + F8 thing here, but I might add that later on.
 | [Randchar](#randchar) | Generates a set number of random characters. | <img src="https://github.com/prokenz101/utilities-py/blob/main/media/python 24x24.png"/> <img src="https://github.com/prokenz101/utilities-py/blob/main/media/csharp 24x24.png"/> |
 | [Binary](#binary) | Turns text into binary characters and vice versa. | <img src="https://github.com/prokenz101/utilities-py/blob/main/media/python 24x24.png"/> <img src="https://github.com/prokenz101/utilities-py/blob/main/media/csharp 24x24.png"/> |
 | [Hexadecimal](#hexadecimal) | Turns text into hexadecimal and vice versa. | <img src="https://github.com/prokenz101/utilities-py/blob/main/media/python 24x24.png"/> <img src="https://github.com/prokenz101/utilities-py/blob/main/media/csharp 24x24.png"/> |
+| [Base64](#base64) | Encodes and decodes text into Base64. | <img src="https://github.com/prokenz101/utilities-py/blob/main/media/csharp 24x24.png"/> |
+| [Base32](#base32) | Encodes and decodes text into Base32 | <img src="https://github.com/prokenz101/utilities-py/blob/main/media/csharp 24x24.png"/> |
 | [Morse](#morse) | Turns text into morse code, and vice versa. | <img src="https://github.com/prokenz101/utilities-py/blob/main/media/csharp 24x24.png"/> |
 | [Spam](#spam) | Types text repeatedly. | <img src="https://github.com/prokenz101/utilities-py/blob/main/media/python 24x24.png"/> |
 | [Autoclick](#autoclick) | An autoclicker. | <img src="https://github.com/prokenz101/utilities-py/blob/main/media/python 24x24.png"/> <img src="https://github.com/prokenz101/utilities-py/blob/main/media/csharp 24x24.png"/> |
@@ -305,6 +307,42 @@ Example: `hexadecimal hello world` returns "68 65 6c 6c 6f 20 77 6f 72 6c 64".
 Example 2: `hexadecimal 68 65 6c 6c 6f 20 77 6f 72 6c 64` returns "hello world".
 
 Aliases: `hex`
+
+<br />
+
+## Base64
+A utility that encodes text into Base64, and also decodes Base64 into regular ASCII text.
+
+Supported Versions: <img src="https://github.com/prokenz101/utilities-py/blob/main/media/csharp 24x24.png"/>
+
+This utility will detect if text is Base64 by itself. It does not need to be told if the text that is given is Base64.
+
+Example: `base64 hello world` will return "aGVsbG8gd29ybGQ=", 
+
+Example 2: `base64 VGhpcyBpcyBqdXN0IGFuIGV4YW1wbGU=` will return "This is just an example.".
+
+There are no aliases for this command.
+
+<br />
+
+## Base32
+A utility that encodes text into Base32, and also decodes Base32 into regular ASCII text.
+
+Supported Versions: <img src="https://github.com/prokenz101/utilities-py/blob/main/media/csharp 24x24.png"/>
+
+This utility cannot detect if the text given is Base32 by itself. So it will have to be provided with what it is supposed to do.
+
+### Modes:
+- `to` Encodes ASCII text to Base32.
+- `from` Decodes Base32 into ASCII text.
+
+Syntax: `base32 <mode> <text/base32>
+
+Example 1: `base32 to hello world` returns "NBSWY3DPEB3W64TMMQ"
+
+Example 2: `base32 from KRUGS4ZANFZSA2TVON2CAYLOEBSXQYLNOBWGKLQ` returns "This is just an example."
+
+There are no aliases for this utility.
 
 <br />
 
