@@ -65,7 +65,7 @@ There is no Shift + F8 thing here, but I might add that later on.
 | [Flip](#flip) | Flips text. hello -> ollǝɥ | <img src="https://github.com/prokenz101/utilities-py/blob/main/media/python 24x24.png"/> <img src="https://github.com/prokenz101/utilities-py/blob/main/media/csharp 24x24.png"/> |
 | [Exponent](#exponent) | Turns numbers and letters into exponents. | <img src="https://github.com/prokenz101/utilities-py/blob/main/media/python 24x24.png"/> <img src="https://github.com/prokenz101/utilities-py/blob/main/media/csharp 24x24.png"/> |
 | [MathItalic](#mathitalic) | Turns letters into math italic letters. xyz -> 𝑥𝑦𝑧 | <img src="https://github.com/prokenz101/utilities-py/blob/main/media/csharp 24x24.png"/> |
-| [Remind](#remind) | A basic reminder. | <img src="https://github.com/prokenz101/utilities-py/blob/main/media/python 24x24.png"/> |
+| [Remind](#remind) | A basic reminder. | <img src="https://github.com/prokenz101/utilities-py/blob/main/media/python 24x24.png"/> <img src="https://github.com/prokenz101/utilities-py/blob/main/media/csharp 24x24.png"/> |
 | [Title](#title) | Turns Each First Letter Into Capital Letter. | <img src="https://github.com/prokenz101/utilities-py/blob/main/media/python 24x24.png"/> <img src="https://github.com/prokenz101/utilities-py/blob/main/media/csharp 24x24.png"/> |
 | [Uppercase](#uppercase) | TURNS EVERY LETTER INTO UPPERCASE!!! | <img src="https://github.com/prokenz101/utilities-py/blob/main/media/python 24x24.png"/> <img src="https://github.com/prokenz101/utilities-py/blob/main/media/csharp 24x24.png"/> |
 | [Lowercase](#lowercase) | turns every uppercase letter into lowercase... | <img src="https://github.com/prokenz101/utilities-py/blob/main/media/python 24x24.png"/> <img src="https://github.com/prokenz101/utilities-py/blob/main/media/csharp 24x24.png"/> |
@@ -528,7 +528,7 @@ Aliases: `mai`
 ## Remind
 A utility that sends a reminder in the form of a notification.
 
-Supported Versions: <img src="https://github.com/prokenz101/utilities-py/blob/main/media/python 24x24.png"/>
+Supported Versions: <img src="https://github.com/prokenz101/utilities-py/blob/main/media/python 24x24.png"/> <img src="https://github.com/prokenz101/utilities-py/blob/main/media/csharp 24x24.png"/>
 
 Units:
 ```
