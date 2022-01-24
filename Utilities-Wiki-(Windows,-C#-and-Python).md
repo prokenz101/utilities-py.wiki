@@ -81,10 +81,37 @@ There is no Shift + F8 thing here, but I might add that later on.
 
 <br />
 
+## Managing Utilities Settings
+This feature only exists for the C# version of utilities. If you are coming here from python, then you can ignore this entire thing.
+
+Supported versions (basically the line above): <img src="https://github.com/prokenz101/utilities-py/blob/main/media/csharp 24x24.png"/> 
+
+All settings (these are case-sensitive):
+- `disableNotifications` Prevents utilities-cs from sending any toast notifications at all. Not recommended. Default Value: **false**.
+- `disableClipboardManipulation` Prevents utilities-cs from copying any text to the clipboard, this makes commands like `cursive` completely useless. **Not at all recommended**. Default Value: **false**.
+- `copyingHotkeyDelay` This denotes how long utilities-cs waits when you press the Ctrl + F8 hotkey. It goes like: {Wait for n milliseconds} then press Ctrl + A {Wait for n milliseconds} then press Ctrl + C, setting this to a low value can make the copying so fast that it copies nothing and just errors. Default Value: **25**.
+- `autoPaste` Makes utilities-cs automatically paste anything that it copies. If you run cursive then it will instantly paste the text that is converted to cursive. This works very well with `pressEscape`. Default value: **false**.
+- `pressEscape` This denotes if utilities-cs will press the escape key when Ctrl + F8 is ran. Utilities commands were mostly designed to run in [PowerToys](https://github.com/microsoft/powertoys), so when a command was run, it would automatically close the PowerToys Run search bar. Default Value: **true**.
+
+### Changing a setting:
+Syntax: `settings modify <setting> <value>`
+
+Example: `settings modify autoPaste true` or `settinsg modify pressEscape false`
+
+You can also reset all your settings to default by running `settings reset`.
+
+**Mutually Exclusive settings:** `autoPaste` and `disableClipboardManipulation` cannot be true at the same time, as there is nothing to automatically paste if the program cannot copy anything. You can try to make them both true, but utilities-cs should just prevent you from doing it and give you a notification should you try to.
+
+**Warning:** This feature is sort of experimental and might bug out randomly and cause the settings feature to completely stop working. If you want to manually reset the settings by yourself, you can find the `settings.json` file that will be generated in `%appdata%\utilities-cs\`. If modifying the values does not work, you can change the values yourself here, or just delete the entire file if you want to. **Do not change any of the datatypes for the settings, like making `pressEscape`'s value to an integer. It is hardcoded to be a boolean and will 100% crash the program.**
+
+There are no aliases for the `settings` command.
+
+<br />
+
 # How to use all of the utilities:
 
 ## Google Search 
-A simple utility which searches google. Prefix is `- `.
+A simple utility that searches google. Prefix is `- `.
 
 Supported Versions: <img src="https://github.com/prokenz101/utilities-py/blob/main/media/python 24x24.png"/> <img src="https://github.com/prokenz101/utilities-py/blob/main/media/csharp 24x24.png"/>
 
