@@ -748,6 +748,6 @@ There are no aliases for this utility.
 Feel free to contact me on discord.
 
 ```
-prokenz101#9729
+101#9729
 ```
 And also if there were any typos, please DM me on discord.
