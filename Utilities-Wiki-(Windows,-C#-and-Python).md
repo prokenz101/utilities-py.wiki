@@ -186,28 +186,48 @@ Supported versions: <img src="https://github.com/prokenz101/utilities-py/blob/ma
 
 **Example:** `all encodings hello world` will give you:
 "Binary: 01101000 01100101 01101100 01101100 01101111 00100000 01110111 01101111 01110010 01101100 01100100
+
 Hexadecimal: 68 65 6c 6c 6f 20 77 6f 72 6c 64
+
 Base64: aGVsbG8gd29ybGQ=
+
 Base32: NBSWY3DPEB3W64TMMQ
+
 GZip: CwAAAB+LCAAAAAAAAArKSM3JyVcozy/KSQEAAAD//wMAhRFKDQsAAAA=
+
 SHA1: 2aae6c35c94fcfb415dbe95f408b9ce91ee846ed
+
 SHA256: b94d27b9934d3e08a52e52d7da7dabfac484efe37a5380ee9088f7ace2efcde9
+
 SHA384: fdbd8e75a67f29f701a4e040385e2e23986303ea10239211af907fcbb83578b3e417cb71ce646efd0819dd8c088de1bd
+
 SHA512: 309ecc489c12d6eb4cc40f50c902f2b4d0ed77ee511a7c7a9bcd3ca86d4cd86f989dd35bc5ff499670da34255b45b0cfd830e81f605dcf7dc5542e93ae9cd76f"
 
 **Example 2:** `all fancy hello world` will give you:
-"Spacer: h e l l o   w o r l d 
+"Spacer: h e l l o   w o r l d
+
 UpperCase: HELLO WORLD
+
 LowerCase: hello world
+
 Cursive: 𝓱𝓮𝓵𝓵𝓸 𝔀𝓸𝓻𝓵𝓭
+
 BubbleText: ⓗⓔⓛⓛⓞ ⓦⓞⓡⓛⓓ
+
 DoubleStruck: 𝕙𝕖𝕝𝕝𝕠 𝕨𝕠𝕣𝕝𝕕
+
 Creepy: h̴̜̕ḗ̸̫̽l̸͔̠̝̪̯͇͐̓͆l̸͔̠̝̪̯͇͐̓͆o̵̧̜̖͈̲͔͂͋́͝ w̸͉͂̈́̅̌̊o̵̧̜̖͈̲͔͂͋́͝r̶͍̎l̸͔̠̝̪̯͇͐̓͆d̸͉͛̈́̊̍͘
+
 Reversed: dlrow olleh
+
 Exponentiated: ʰᵉˡˡᵒ ʷᵒʳˡᵈ
+
 Flipped: plɹoʍ ollǝɥ
+
 TitleCase: Hello World
+
 Morse: .... . .-.. .-.. --- / .-- --- .-. .-.. -.. 
+
 MathItalic: ℎ𝑒𝑙𝑙𝑜 𝑤𝑜𝑟𝑙𝑑"
 
 There are no aliases for this utility.
