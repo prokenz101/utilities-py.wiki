@@ -36,12 +36,13 @@ There is no Shift + F8 thing here, but I might add that later on.
 <br />
 
 ## Current Utilities:
-| Utility                              | Summary | Supported Versions |
+| Utility | Summary | Supported Versions |
 ---|---|:-:|
 | [Google Search](#google-search) | Searches google. | <img src="https://github.com/prokenz101/utilities-py/blob/main/media/python 24x24.png"/> <img src="https://github.com/prokenz101/utilities-py/blob/main/media/csharp 24x24.png"/> |
 | [Youtube Search](#youtube-search) | Searches youtube. | <img src="https://github.com/prokenz101/utilities-py/blob/main/media/python 24x24.png"/> <img src="https://github.com/prokenz101/utilities-py/blob/main/media/csharp 24x24.png"/> |
 | [Google Images Search](#google-images-search) | Searches google images. | <img src="https://github.com/prokenz101/utilities-py/blob/main/media/python 24x24.png"/> <img src="https://github.com/prokenz101/utilities-py/blob/main/media/csharp 24x24.png"/> |
-| [Translate](#translate) | Translates text via google translate. | <img src="https://github.com/prokenz101/utilities-py/blob/main/media/python 24x24.png"/>  <img src="https://github.com/prokenz101/utilities-py/blob/main/media/csharp 24x24.png"/>|
+| [Translate](#translate) | Translates text via google translate. | <img src="https://github.com/prokenz101/utilities-py/blob/main/media/python 24x24.png"/>  <img src="https://github.com/prokenz101/utilities-py/blob/main/media/csharp 24x24.png"/> |
+| [All](#all) | Gives you every form of text that you can get in utilities-cs. | <img src="https://github.com/prokenz101/utilities-py/blob/main/media/csharp 24x24.png"/> |
 | [Spacer](#spacer) | Spaces out text -> h e l l o. | <img src="https://github.com/prokenz101/utilities-py/blob/main/media/python 24x24.png"/> <img src="https://github.com/prokenz101/utilities-py/blob/main/media/csharp 24x24.png"/> |
 | [Sarcasm](#sarcasm) | Randomly switches case, lIkE ThIs | <img src="https://github.com/prokenz101/utilities-py/blob/main/media/python 24x24.png"/> <img src="https://github.com/prokenz101/utilities-py/blob/main/media/csharp 24x24.png"/> |
 | [Spoilerspam](#spoilerspam) | Turns each induvidual letter into a spoiler. (For Discord) | <img src="https://github.com/prokenz101/utilities-py/blob/main/media/python 24x24.png"/> <img src="https://github.com/prokenz101/utilities-py/blob/main/media/csharp 24x24.png"/> |
@@ -52,6 +53,11 @@ There is no Shift + F8 thing here, but I might add that later on.
 | [Hexadecimal](#hexadecimal) | Turns text into hexadecimal and vice versa. | <img src="https://github.com/prokenz101/utilities-py/blob/main/media/python 24x24.png"/> <img src="https://github.com/prokenz101/utilities-py/blob/main/media/csharp 24x24.png"/> |
 | [Base64](#base64) | Encodes and decodes text into Base64. | <img src="https://github.com/prokenz101/utilities-py/blob/main/media/csharp 24x24.png"/> |
 | [Base32](#base32) | Encodes and decodes text into Base32 | <img src="https://github.com/prokenz101/utilities-py/blob/main/media/csharp 24x24.png"/> |
+| [GZip](#gzip) | Compresses and Decompresses text into GZip. | <img src="https://github.com/prokenz101/utilities-py/blob/main/media/csharp 24x24.png"/> |
+| [SHA1](#shahashing) | Hashes text into SHA1 | <img src="https://github.com/prokenz101/utilities-py/blob/main/media/csharp 24x24.png"/> |
+| [SHA256](#shahashing) | Hashes text into SHA256 | <img src="https://github.com/prokenz101/utilities-py/blob/main/media/csharp 24x24.png"/> |
+| [SHA384](#shahashing) | Hashes text into SHA384 | <img src="https://github.com/prokenz101/utilities-py/blob/main/media/csharp 24x24.png"/> |
+| [SHA512](#shahashing) | Hashes text into SHA512 | <img src="https://github.com/prokenz101/utilities-py/blob/main/media/csharp 24x24.png"/> |
 | [Morse](#morse) | Turns text into morse code, and vice versa. | <img src="https://github.com/prokenz101/utilities-py/blob/main/media/csharp 24x24.png"/> |
 | [Spam](#spam) | Types text repeatedly. | <img src="https://github.com/prokenz101/utilities-py/blob/main/media/python 24x24.png"/> |
 | [Autoclick](#autoclick) | An autoclicker. | <img src="https://github.com/prokenz101/utilities-py/blob/main/media/python 24x24.png"/> <img src="https://github.com/prokenz101/utilities-py/blob/main/media/csharp 24x24.png"/> |
@@ -72,7 +78,7 @@ There is no Shift + F8 thing here, but I might add that later on.
 | [ArrowMouse](#arrowmouse) | Lets you move mouse pointer using arrow keys. | <img src="https://github.com/prokenz101/utilities-py/blob/main/media/python 24x24.png"/> |
 | [Format](#format) | Formats a sentence with other utilities. | <img src="https://github.com/prokenz101/utilities-py/blob/main/media/python 24x24.png"/> <img src="https://github.com/prokenz101/utilities-py/blob/main/media/csharp 24x24.png"/> |
 | [Percentage](#percentage) | Finds `n` percentage of a number. | <img src="https://github.com/prokenz101/utilities-py/blob/main/media/csharp 24x24.png"/> |
-| [Cube Root](#cube-root) | Finds cube root of a number. | <img src="https://github.com/prokenz101/utilities-py/blob/main/media/python 24x24.png"/> |
+| [Cube Root](#cube-root) | Finds cube root of a number. | <img src="https://github.com/prokenz101/utilities-py/blob/main/media/python 24x24.png"/> <img src="https://github.com/prokenz101/utilities-py/blob/main/media/csharp 24x24.png"/> |
 | [HCF](#hcf) | Finds HCF of numbers. | <img src="https://github.com/prokenz101/utilities-py/blob/main/media/python 24x24.png"/> <img src="https://github.com/prokenz101/utilities-py/blob/main/media/csharp 24x24.png"/> |
 | [LCM](#lcm) | Finds LCM of numbers. | <img src="https://github.com/prokenz101/utilities-py/blob/main/media/python 24x24.png"/> <img src="https://github.com/prokenz101/utilities-py/blob/main/media/csharp 24x24.png"/> |
 | [Fraction](#fraction) | Generates a fraction. 1/2 -> ¹⁄₂ | <img src="https://github.com/prokenz101/utilities-py/blob/main/media/python 24x24.png"/> <img src="https://github.com/prokenz101/utilities-py/blob/main/media/csharp 24x24.png"/> |
@@ -165,6 +171,49 @@ There are no aliases for this utility.
 
 <br />
 
+## All
+A utility that gives you every form of text that is possible within utilities-cs.
+
+Supported versions: <img src="https://github.com/prokenz101/utilities-py/blob/main/media/csharp 24x24.png"/>
+
+### Syntax:
+`all <mode> <text>`
+
+### Modes:
+- everything
+- encodings
+- fancy
+
+**Example:** `all encodings hello world` will give you:
+"Binary: 01101000 01100101 01101100 01101100 01101111 00100000 01110111 01101111 01110010 01101100 01100100
+Hexadecimal: 68 65 6c 6c 6f 20 77 6f 72 6c 64
+Base64: aGVsbG8gd29ybGQ=
+Base32: NBSWY3DPEB3W64TMMQ
+GZip: CwAAAB+LCAAAAAAAAArKSM3JyVcozy/KSQEAAAD//wMAhRFKDQsAAAA=
+SHA1: 2aae6c35c94fcfb415dbe95f408b9ce91ee846ed
+SHA256: b94d27b9934d3e08a52e52d7da7dabfac484efe37a5380ee9088f7ace2efcde9
+SHA384: fdbd8e75a67f29f701a4e040385e2e23986303ea10239211af907fcbb83578b3e417cb71ce646efd0819dd8c088de1bd
+SHA512: 309ecc489c12d6eb4cc40f50c902f2b4d0ed77ee511a7c7a9bcd3ca86d4cd86f989dd35bc5ff499670da34255b45b0cfd830e81f605dcf7dc5542e93ae9cd76f"
+
+**Example 2:** `all fancy hello world` will give you:
+"Spacer: h e l l o   w o r l d 
+UpperCase: HELLO WORLD
+LowerCase: hello world
+Cursive: 𝓱𝓮𝓵𝓵𝓸 𝔀𝓸𝓻𝓵𝓭
+BubbleText: ⓗⓔⓛⓛⓞ ⓦⓞⓡⓛⓓ
+DoubleStruck: 𝕙𝕖𝕝𝕝𝕠 𝕨𝕠𝕣𝕝𝕕
+Creepy: h̴̜̕ḗ̸̫̽l̸͔̠̝̪̯͇͐̓͆l̸͔̠̝̪̯͇͐̓͆o̵̧̜̖͈̲͔͂͋́͝ w̸͉͂̈́̅̌̊o̵̧̜̖͈̲͔͂͋́͝r̶͍̎l̸͔̠̝̪̯͇͐̓͆d̸͉͛̈́̊̍͘
+Reversed: dlrow olleh
+Exponentiated: ʰᵉˡˡᵒ ʷᵒʳˡᵈ
+Flipped: plɹoʍ ollǝɥ
+TitleCase: Hello World
+Morse: .... . .-.. .-.. --- / .-- --- .-. .-.. -.. 
+MathItalic: ℎ𝑒𝑙𝑙𝑜 𝑤𝑜𝑟𝑙𝑑"
+
+There are no aliases for this utility.
+
+<br />
+
 ## Spacer
 A utility that spaces out your text.
 
@@ -215,34 +264,59 @@ Copypaste is most useful for getting french letters without a french keyboard.
 
 List of all strings in copypaste: (I'm too lazy to type it all out so you can just have the dictionary.)
 ```
-"aigu e": "é", "aigu E": "É", "grave a": "à",
-"grave e": "è", "grave u": "ù", "grave A": "À",
-"grave E": "È", "grave U": "Ù", "chapeau a": "â",
-"chapeau e": "ê", "chapeau i": "î", "chapeau o": "ô",
-"chapeau u": "û", "chapeau A": "Â", "chapeau E": "Ê",
-"chapeau I": "Î", "chapeau O": "Ô", "chapeau U": "Û",
-"trema e": "ë", "trema i": "ï", "trema u": "ü", "bullet": "•",
-"trema E": "Ë", "trema I": "Ï", "trema U": "Ü",
-"cedille c": "ç", "cedille C": "Ç", "3164": "ㅤ",
-"hangul filler": "ㅤ", "divison": "÷", "divide": "÷", "multi": "×",
-"!=": "≠", "congruence": "≅", "greater than or equal to": "≥",
-">=": "≥", "lesser than or equal to": "≤", "<=": "≤",
-"shrug": R"¯\_(ツ)_/¯", "trademark": "™️", "copyright": "©️",
-"music": "♩♪♫♬", "therefore": "∴", "x": "𝑥", "y": "𝑦", "csprint": """using System;
-
-namespace Code
-{
-    class Program
-    {
-        static void Main(string[] args)
-        {
-            Console.WriteLine("");
-        }
-    }
-}"""
+{ "aigu e", "é" },
+{ "aigu E", "É" },
+{ "grave a", "à" },
+{ "grave e", "è" },
+{ "grave u", "ù" },
+{ "grave A", "À" },
+{ "grave E", "È" },
+{ "grave U", "Ù" },
+{ "chapeau a", "â" },
+{ "chapeau e", "ê" },
+{ "chapeau i", "î" },
+{ "chapeau o", "ô" },
+{ "chapeau u", "û" },
+{ "chapeau A", "Â" },
+{ "chapeau E", "Ê" },
+{ "chapeau I", "Î" },
+{ "chapeau O", "Ô" },
+{ "chapeau U", "Û" },
+{ "trema e", "ë" },
+{ "trema i", "ï" },
+{ "trema u", "ü" },
+{ "bullet", "•" },
+{ "trema E", "Ë" },
+{ "trema I", "Ï" },
+{ "trema U", "Ü" },
+{ "cedille c", "ç" },
+{ "cedille C", "Ç" },
+{ "3164", "ㅤ" },
+{ "hangul filler", "ㅤ" },
+{ "divison", "÷" },
+{ "divide", "÷" },
+{ "multi", "×" },
+{ "!=", "≠" },
+{ "congruence", "≅" },
+{ "greater than or equal to", "≥" },
+{ ">=", "≥" },
+{ "lesser than or equal to", "≤" },
+{ "<=", "≤" },
+{ "shrug", @"¯\_(ツ)_/¯" },
+{ "trademark", "™️" },
+{ "tm", "™️" },
+{ "registered","®" },
+{ "rtm", "®" },
+{ "copyright", "©️" },
+{ "music", "♩♪♫♬" },
+{ "therefore", "∴" },
+{ "<==", "⇐" },
+{ "==>", "⇒" },
+{ "<-", "⭠" },
+{ "->", "⭢" },
+{ "<<-", "↞" },
+{ "->>", "↠" }
 ```
-
-A small note, the "csprint" trigger is not there on utilities-cs.
 
 Aliases: `cp`
 
@@ -284,7 +358,7 @@ A utility that converts text into binary and vice versa.
 
 Supported Versions: <img src="https://github.com/prokenz101/utilities-py/blob/main/media/python 24x24.png"/> <img src="https://github.com/prokenz101/utilities-py/blob/main/media/csharp 24x24.png"/>
 
-This utility detects if text is binary or not and then changes it accordingly.
+This utility detects if the text is binary or not and then changes it accordingly.
 
 
 Example: `binary 1101000 1100101 1101100 1101100 1101111 00100000 1110111 1101111 1110010 1101100 1100100` returns "hello world".
@@ -296,7 +370,7 @@ There are no aliases for this utility.
 <br />
 
 ## Hexadecimal
-A utility that converts text into hexa decimal and vice versa.
+A utility that converts text into hexadecimal and vice versa.
 
 Supported Versions: <img src="https://github.com/prokenz101/utilities-py/blob/main/media/python 24x24.png"/> <img src="https://github.com/prokenz101/utilities-py/blob/main/media/csharp 24x24.png"/>
 
@@ -315,7 +389,7 @@ A utility that encodes text into Base64, and also decodes Base64 into regular AS
 
 Supported Versions: <img src="https://github.com/prokenz101/utilities-py/blob/main/media/csharp 24x24.png"/>
 
-This utility will detect if text is Base64 by itself. It does not need to be told if the text that is given is Base64.
+This utility will detect if the text is Base64 by itself. It does not need to be told if the text that is given is Base64.
 
 Example: `base64 hello world` will return "aGVsbG8gd29ybGQ=", 
 
@@ -343,6 +417,44 @@ Example 1: `base32 to hello world` returns "NBSWY3DPEB3W64TMMQ"
 Example 2: `base32 from KRUGS4ZANFZSA2TVON2CAYLOEBSXQYLNOBWGKLQ` returns "This is just an example."
 
 There are no aliases for this utility.
+
+<br />
+
+## GZip
+This utility compresses and decompresses text into GZip and from GZip.
+
+Supported Versions: <img src="https://github.com/prokenz101/utilities-py/blob/main/media/csharp 24x24.png"/>
+
+This utility cannot detect if the text given is already GZip. So it will have to be provided with what it is supposed to do.
+
+### Modes:
+- `to` Compresses text to GZip.
+- `from` Decompresses text from GZip.
+
+Example: `gzip to hello world` returns "CwAAAB+LCAAAAAAAAArKSM3JyVcozy/KSQEAAAD//wMAhRFKDQsAAAA=".
+
+Example 2: `gzip from CwAAAB+LCAAAAAAAAArKSM3JyVcozy/KSQEAAAD//wMAhRFKDQsAAAA=` returns "hello world".
+
+There are no aliases for this utility.
+
+<br />
+
+## SHAHashing
+This utility hashes text into the various SHA forms.
+
+Supported versions: <img src="https://github.com/prokenz101/utilities-py/blob/main/media/csharp 24x24.png"/>
+
+### Modes:
+- SHA1
+- SHA256
+- SHA384
+- SHA512
+
+Example: `sha256 hello world` returns "b94d27b9934d3e08a52e52d7da7dabfac484efe37a5380ee9088f7ace2efcde9".
+
+Example 2: `sha384 hello world` returns "fdbd8e75a67f29f701a4e040385e2e23986303ea10239211af907fcbb83578b3e417cb71ce646efd0819dd8c088de1bd".
+
+There are no aliases other than the main modes for this utility.
 
 <br />
 
@@ -634,7 +746,7 @@ Example with alias: `% 50% of 971` returns 485.5
 ## Cube Root
 A utility which finds the cube root of a number, sends the answer as a notification and copies it to your clipboard.
 
-Supported Versions: <img src="https://github.com/prokenz101/utilities-py/blob/main/media/python 24x24.png"/>
+Supported Versions: <img src="https://github.com/prokenz101/utilities-py/blob/main/media/python 24x24.png"/> <img src="https://github.com/prokenz101/utilities-py/blob/main/media/csharp 24x24.png"/>
 
 This utility does make use of the `cbrt()` function in numpy.
 
