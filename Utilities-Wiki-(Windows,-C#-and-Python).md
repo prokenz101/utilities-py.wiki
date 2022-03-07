@@ -75,9 +75,12 @@ There is no Shift + F8 thing here, but I might add that later on.
 | [Title](#title) | Turns Each First Letter Into Capital Letter. | <img src="https://github.com/prokenz101/utilities-py/blob/main/media/python 24x24.png"/> <img src="https://github.com/prokenz101/utilities-py/blob/main/media/csharp 24x24.png"/> |
 | [Uppercase](#uppercase) | TURNS EVERY LETTER INTO UPPERCASE!!! | <img src="https://github.com/prokenz101/utilities-py/blob/main/media/python 24x24.png"/> <img src="https://github.com/prokenz101/utilities-py/blob/main/media/csharp 24x24.png"/> |
 | [Lowercase](#lowercase) | turns every uppercase letter into lowercase... | <img src="https://github.com/prokenz101/utilities-py/blob/main/media/python 24x24.png"/> <img src="https://github.com/prokenz101/utilities-py/blob/main/media/csharp 24x24.png"/> |
+| [Snakecase](#snakecase) | converts_text_into_snake_case | <img src="https://github.com/prokenz101/utilities-py/blob/main/media/csharp 24x24.png"/> |
+| [Camelcase](#camelcase) | convertsTextIntoCamelCase | <img src="https://github.com/prokenz101/utilities-py/blob/main/media/csharp 24x24.png"/> |
 | [ArrowMouse](#arrowmouse) | Lets you move mouse pointer using arrow keys. | <img src="https://github.com/prokenz101/utilities-py/blob/main/media/python 24x24.png"/> |
 | [Format](#format) | Formats a sentence with other utilities. | <img src="https://github.com/prokenz101/utilities-py/blob/main/media/python 24x24.png"/> <img src="https://github.com/prokenz101/utilities-py/blob/main/media/csharp 24x24.png"/> |
 | [Percentage](#percentage) | Finds `n` percentage of a number. | <img src="https://github.com/prokenz101/utilities-py/blob/main/media/csharp 24x24.png"/> |
+| [Divide](#divide) | Divides two numbers and returns quotient and remainder. | <img src="https://github.com/prokenz101/utilities-py/blob/main/media/csharp 24x24.png"/> |
 | [Cube Root](#cube-root) | Finds cube root of a number. | <img src="https://github.com/prokenz101/utilities-py/blob/main/media/python 24x24.png"/> <img src="https://github.com/prokenz101/utilities-py/blob/main/media/csharp 24x24.png"/> |
 | [HCF](#hcf) | Finds HCF of numbers. | <img src="https://github.com/prokenz101/utilities-py/blob/main/media/python 24x24.png"/> <img src="https://github.com/prokenz101/utilities-py/blob/main/media/csharp 24x24.png"/> |
 | [LCM](#lcm) | Finds LCM of numbers. | <img src="https://github.com/prokenz101/utilities-py/blob/main/media/python 24x24.png"/> <img src="https://github.com/prokenz101/utilities-py/blob/main/media/csharp 24x24.png"/> |
@@ -94,19 +97,26 @@ This feature only exists for the C# version of utilities. If you are coming here
 
 Supported versions (basically the line above): <img src="https://github.com/prokenz101/utilities-py/blob/main/media/csharp 24x24.png"/> 
 
-All settings (these are case-sensitive):
+### All modes of the main `settings` command:
+There are many modes of the settis command, they are:
+- `modify` This allows you to modify a setting. More info on modifying settings is shown below.
+- `reset` Resets all settings back to default.
+- `list` Lists all the settings that you can change.
+- `open` Opens the settings.json file where all the settings are stored.
+- `refresh` Refreshes the program's settings when you make changes to the settings.json file. (You can also just re-open utilities-cs for the same effect.)
+
+### All settings (these are case-sensitive):
 - `disableNotifications` Prevents utilities-cs from sending any toast notifications at all. Not recommended. Default Value: **false**.
 - `disableClipboardManipulation` Prevents utilities-cs from copying any text to the clipboard, this makes commands like `cursive` completely useless. **Not at all recommended**. Default Value: **false**.
 - `copyingHotkeyDelay` This denotes how long utilities-cs waits when you press the Ctrl + F8 hotkey. It goes like: {Wait for n milliseconds} then press Ctrl + A {Wait for n milliseconds} then press Ctrl + C, setting this to a low value can make the copying so fast that it copies nothing and just errors. Default Value: **25**.
 - `autoPaste` Makes utilities-cs automatically paste anything that it copies. If you run cursive then it will instantly paste the text that is converted to cursive. This works very well with `pressEscape`. Default value: **false**.
 - `pressEscape` This denotes if utilities-cs will press the escape key when Ctrl + F8 is ran. Utilities commands were mostly designed to run in [PowerToys](https://github.com/microsoft/powertoys), so when a command was run, it would automatically close the PowerToys Run search bar. Default Value: **true**.
+- `allCommandHideNames` This denotes if the `all` command will show what command mode is being used before the text. Like instead of `Cursive: 𝓱𝓮𝓵𝓵𝓸` it will only show `𝓱𝓮𝓵𝓵𝓸`. It basically just hides the cursive``.
 
 ### Changing a setting:
 Syntax: `settings modify <setting> <value>`
 
 Example: `settings modify autoPaste true` or `settinsg modify pressEscape false`
-
-You can also reset all your settings to default by running `settings reset`.
 
 **Mutually Exclusive settings:** `autoPaste` and `disableClipboardManipulation` cannot be true at the same time, as there is nothing to automatically paste if the program cannot copy anything. You can try to make them both true, but utilities-cs should just prevent you from doing it and give you a notification should you try to.
 
@@ -186,6 +196,7 @@ Supported versions: <img src="https://github.com/prokenz101/utilities-py/blob/ma
 
 **Example:** `all encodings hello world` will give you:
 
+```
 "Binary: 01101000 01100101 01101100 01101100 01101111 00100000 01110111 01101111 01110010 01101100 01100100
 
 Hexadecimal: 68 65 6c 6c 6f 20 77 6f 72 6c 64
@@ -203,9 +214,11 @@ SHA256: b94d27b9934d3e08a52e52d7da7dabfac484efe37a5380ee9088f7ace2efcde9
 SHA384: fdbd8e75a67f29f701a4e040385e2e23986303ea10239211af907fcbb83578b3e417cb71ce646efd0819dd8c088de1bd
 
 SHA512: 309ecc489c12d6eb4cc40f50c902f2b4d0ed77ee511a7c7a9bcd3ca86d4cd86f989dd35bc5ff499670da34255b45b0cfd830e81f605dcf7dc5542e93ae9cd76f"
+```
 
 **Example 2:** `all fancy hello world` will give you:
 
+```
 "Spacer: h e l l o   w o r l d
 
 UpperCase: HELLO WORLD
@@ -231,6 +244,7 @@ TitleCase: Hello World
 Morse: .... . .-.. .-.. --- / .-- --- .-. .-.. -.. 
 
 MathItalic: ℎ𝑒𝑙𝑙𝑜 𝑤𝑜𝑟𝑙𝑑"
+```
 
 There are no aliases for this utility.
 
@@ -723,6 +737,28 @@ There are no aliases for this utility.
 
 <br />
 
+## Snakecase
+A utility that converts tesxt into snakecase.
+
+Supported Versions: <img src="https://github.com/prokenz101/utilities-py/blob/main/media/csharp 24x24.png"/>
+
+Example: `snakecase hello world` returns "hello_world".
+
+There are no aliases for this utility.
+
+<br />
+
+## Camelcase
+A utility that converts text to camelcase.
+
+Supported Versions: <img src="https://github.com/prokenz101/utilities-py/blob/main/media/csharp 24x24.png"/>
+
+Example: `camelcase hello world` returns "helloWorld".
+
+There are no aliases for this utility.
+
+<br />
+
 ## Format
 A utility that formats text inside curly braces to utilities.
 
@@ -762,6 +798,19 @@ The % after the first number and the `of` are required. Without them, the functi
 Aliases: `percent`, `%`
 
 Example with alias: `% 50% of 971` returns 485.5
+
+<br />
+
+## Divide
+A utility that divides two numbers, but instead of returning a decimal number, it will return the quotient as well as the remanderremainder.
+
+Supported Versions: <img src="https://github.com/prokenz101/utilities-py/blob/main/media/csharp 24x24.png"/>
+
+Example: `divide 12 7` will return "Answer: 1 and Remainder: 5".
+
+Example 2: `divide 15 5` will return "Answer: 3".
+
+There are no aliases for this utility.
 
 <br />
 
